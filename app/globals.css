@@ -181,3 +181,29 @@ footer{padding-bottom:0;overflow:hidden}
   .foot-bar{font-size:13.5px}
   .foot-wordmark{font-size:12.2vw}
 }
+
+/* Mobile padding audit fix: section.block shorthand was overriding .wrap side padding */
+section.block.wrap{padding-left:24px;padding-right:24px}
+h1,h2,.lead{max-width:100%}
+@media(max-width:900px){
+  .wrap,section.block.wrap{padding-left:22px;padding-right:22px}
+  section.block{padding-top:40px;padding-bottom:40px}
+  .hero{padding:48px 22px 28px}
+  .gallery{gap:14px;padding-top:22px}
+  .grid2,.grid3{gap:14px}
+  .card{padding:22px 20px}
+  h2{font-size:clamp(32px,8.6vw,42px);overflow-wrap:break-word}
+  .lead{font-size:16.5px}
+  footer{padding-top:38px;margin-top:28px}
+  .foot{gap:26px}
+  .foot-bar{margin-top:32px;padding-top:18px}
+  body{padding-bottom:calc(132px + env(safe-area-inset-bottom))}
+  .analyzer{padding:22px 18px}
+  .faq details{padding:17px 2px}
+  .marquee{margin:34px 0}
+}
+@media(max-width:380px){
+  .wrap,section.block.wrap{padding-left:20px;padding-right:20px}
+  .hero{padding-left:20px;padding-right:20px}
+  .card{padding:20px 18px}
+}
