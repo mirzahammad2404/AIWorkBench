@@ -1,6 +1,15 @@
+import { pageMetadata, faqJsonLd } from "@/lib/seo";
+import JsonLd from "@/components/JsonLd";
 import Link from "next/link";
 import Hero from "@/components/Hero";
 
+export const metadata = pageMetadata("Free Prompt Enhancer and Analyzer", "Free prompt enhancer and prompt analyzer for 8 roles. Paste a rough prompt, get red flags, structure fixes and a copy ready prompt for ChatGPT, Gemini or Claude.", "");
+const HOME_FAQS: [string, string][] = [
+  ["Is everything free?", "Yes. The MVP has no paid tools and no account wall. A pro layer may come later for saved history and presets."],
+  ["Is my text uploaded?", "No. Analysis runs in your browser. Nothing is sent to a server."],
+  ["Is the analyzer using AI?", "It is rule based analysis built from prompt structure rules per role. That keeps it instant, private and free."],
+  ["Which AI tools does it work with?", "ChatGPT, Gemini and Claude, each with its own structure notes."],
+];
 export default function Home() {
   const roles = [
     ["Content Writer", "Hook, body and CTA marked and rebuilt.", "Weak hook flagged, 3 hook types given"],
@@ -15,6 +24,7 @@ export default function Home() {
   const names = roles.map((r) => r[0]);
   return (
     <>
+      <JsonLd data={faqJsonLd(HOME_FAQS)} />
       <Hero />
       <div className="wrap">
         <div className="gallery">
@@ -39,7 +49,7 @@ export default function Home() {
         <p className="label">Flagship tool</p>
         <h2>Your prompt, marked like a teacher would.</h2>
         <p className="lead">Choose from 8 roles, from content writer to job seeker. Paste a rough prompt or script. The analyzer flags weak hooks, missing audience, vague words and missing calls to action, then rebuilds hook, body and CTA structure for your role.</p>
-        <p style={{ marginTop: 22 }}><Link className="btn btn-primary btn-lg" href="/tools/prompt-enhancer">Analyze my prompt</Link></p>
+        <p style={{ marginTop: 22 }}><Link className="btn btn-primary btn-lg" href="/tools/prompt-enhancer">Analyze my prompt for free</Link></p>
       </section>
 
       <section className="block wrap reveal">
@@ -67,12 +77,7 @@ export default function Home() {
       <section className="block wrap reveal">
         <p className="label">Questions</p>
         <div className="faq">
-          {[
-            ["Is everything free?", "Yes. The MVP has no paid tools and no account wall. A pro layer may come later for saved history and presets."],
-            ["Is my text uploaded?", "No. Analysis runs in your browser. Nothing is sent to a server."],
-            ["Is the analyzer using AI?", "It is rule based analysis built from prompt structure rules per role. That keeps it instant, private and free."],
-            ["Which AI tools does it work with?", "ChatGPT, Gemini and Claude, each with its own structure notes."],
-          ].map(([q, a]) => <details key={q}><summary>{q}</summary><p>{a}</p></details>)}
+          {HOME_FAQS.map(([q, a]) => <details key={q}><summary>{q}</summary><p>{a}</p></details>)}
         </div>
       </section>
     </>

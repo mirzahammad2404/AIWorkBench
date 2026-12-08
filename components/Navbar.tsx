@@ -43,7 +43,7 @@ export default function Navbar() {
         <Link className="logo" href="/"><span className="logo-mark">a<span className="logo-dot">.</span></span>ai workbenches</Link>
         <nav className="nav-pill" aria-label="main">
           {LINKS.map((l) => (
-            <Link key={l.href} href={l.href} className={isActive(l.href) ? "active" : ""}>{l.label}</Link>
+            <Link key={l.href} href={l.href} className={isActive(l.href) ? "active" : ""} aria-current={isActive(l.href) ? "page" : undefined}>{l.label}</Link>
           ))}
         </nav>
         <div className="nav-right">
