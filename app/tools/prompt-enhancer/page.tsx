@@ -15,7 +15,7 @@ export default function Page() {
         {[
           ["How does the score work?", "Rules check hook strength, audience, format, constraints, numbers, examples, body flow and call to action for your role. Each red flag shows the fix."],
           ["Is my script uploaded?", "No. Analysis runs in your browser with rule based checks. Nothing leaves your device."],
-          ["Which platforms are supported?", "ChatGPT, Gemini, Claude, image and video, each with its own structure notes."],
+          ["Which platforms are supported?", "ChatGPT, Gemini and Claude, each with its own structure notes."],
         ].map(([q, a]) => <details key={q}><summary>{q}</summary><p>{a}</p></details>)}
       </div>
     </section>

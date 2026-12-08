@@ -71,7 +71,7 @@ export default function Home() {
             ["Is everything free?", "Yes. The MVP has no paid tools and no account wall. A pro layer may come later for saved history and presets."],
             ["Is my text uploaded?", "No. Analysis runs in your browser. Nothing is sent to a server."],
             ["Is the analyzer using AI?", "It is rule based analysis built from prompt structure rules per role. That keeps it instant, private and free."],
-            ["Which AI tools does it work with?", "ChatGPT, Gemini and Claude, plus image and video prompt structure."],
+            ["Which AI tools does it work with?", "ChatGPT, Gemini and Claude, each with its own structure notes."],
           ].map(([q, a]) => <details key={q}><summary>{q}</summary><p>{a}</p></details>)}
         </div>
       </section>

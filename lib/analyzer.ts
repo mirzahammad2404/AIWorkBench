@@ -1,5 +1,5 @@
 export const ROLES = ["Content Writer","Student","Employee","Marketer","Developer","Business Owner","Teacher","Job Seeker"] as const;
-export const PLATFORMS = ["ChatGPT","Gemini","Claude","Image","Video"] as const;
+export const PLATFORMS = ["ChatGPT","Gemini","Claude"] as const;
 export type Role = typeof ROLES[number];
 export type Platform = typeof PLATFORMS[number];
 
@@ -138,8 +138,6 @@ export function analyze(input: {
     ChatGPT: "Use clear headings and ask for the final answer only, no preamble.",
     Gemini: "Use short labeled sections and ask for sources or steps where useful.",
     Claude: "Give context first, then the task, then the exact output format.",
-    Image: "Describe subject, style, lighting, composition, colors and aspect ratio. State what to exclude.",
-    Video: "Describe scene by scene with camera movement, duration, subject action and ending frame.",
   };
 
   const enhanced = [
