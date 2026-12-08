@@ -207,3 +207,8 @@ h1,h2,.lead{max-width:100%}
   .hero{padding-left:20px;padding-right:20px}
   .card{padding:20px 18px}
 }
+/* competitor style animated dot background */
+body::before{content:"";position:fixed;inset:-60px;z-index:-1;pointer-events:none;background-image:radial-gradient(rgba(243,237,226,.20) 1px,transparent 1.4px),radial-gradient(rgba(255,107,26,.12) 1px,transparent 1.4px);background-size:46px 46px,74px 74px;background-position:0 0,23px 31px;animation:dotDrift 26s linear infinite alternate,dotTwinkle 5s ease-in-out infinite alternate}
+@keyframes dotDrift{from{transform:translate3d(0,0,0)}to{transform:translate3d(28px,18px,0)}}
+@keyframes dotTwinkle{from{opacity:.45}to{opacity:.95}}
+@media (prefers-reduced-motion:reduce){body::before{animation:none}}
