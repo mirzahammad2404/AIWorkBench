@@ -20,10 +20,8 @@ export default function Navbar() {
   const path = usePathname();
   const router = useRouter();
   const [searchOpen, setSearchOpen] = useState(false);
-  const [menuOpen, setMenuOpen] = useState(false);
   const [q, setQ] = useState("");
   const [scrolled, setScrolled] = useState(false);
-  useEffect(() => { setMenuOpen(false); }, [path]);
   useEffect(() => {
     const on = () => {
       setScrolled(window.scrollY > 24);
@@ -39,6 +37,7 @@ export default function Navbar() {
   }, []);
   const isActive = (href: string) => href === "/" ? path === "/" : path.startsWith(href);
   return (
+    <>
     <header className={`nav-shell ${scrolled ? "scrolled" : ""}`}>
       <div className="nav-row">
         <Link className="logo" href="/"><span className="logo-mark">a<span className="logo-dot">.</span></span>ai workbenches</Link>
@@ -50,14 +49,16 @@ export default function Navbar() {
         <div className="nav-right">
           <span className="signin" style={{ color: "var(--muted)" }}>sign in soon</span>
           <button className="icon-btn search-btn" aria-label="search" onClick={() => setSearchOpen(!searchOpen)}>⌕</button>
-          <button className="menu-btn" aria-label="menu" aria-expanded={menuOpen} onClick={() => setMenuOpen(!menuOpen)}>
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden><circle cx="5" cy="12" r="1.8" /><circle cx="12" cy="12" r="1.8" /><circle cx="19" cy="12" r="1.8" /></svg>
-            menu
-          </button>
           <Link className="btn btn-primary" href="/tools/prompt-enhancer">try free</Link>
         </div>
       </div>
-      <nav className={`popup-nav ${menuOpen ? "open" : ""}`} aria-label="mobile">
+      <div className={`search-row ${searchOpen ? "open" : ""}`}>
+        <input type="text" placeholder="search, for example prompt enhancer"
+          value={q} onChange={(e) => setQ(e.target.value)}
+          onKeyDown={(e) => { if (e.key === "Enter") router.push(`/tools?q=${encodeURIComponent(q)}`); }} />
+      </div>
+    </header>
+      <nav className="popup-nav" aria-label="mobile">
         {POPUP.map((l) => (
           <Link key={l.href} href={l.href} className={isActive(l.href) ? "active" : ""} aria-current={isActive(l.href) ? "page" : undefined}>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round" strokeLinecap="round" aria-hidden>{l.icon}</svg>
@@ -65,11 +66,6 @@ export default function Navbar() {
           </Link>
         ))}
       </nav>
-      <div className={`search-row ${searchOpen ? "open" : ""}`}>
-        <input type="text" placeholder="search, for example prompt enhancer"
-          value={q} onChange={(e) => setQ(e.target.value)}
-          onKeyDown={(e) => { if (e.key === "Enter") router.push(`/tools?q=${encodeURIComponent(q)}`); }} />
-      </div>
-    </header>
+    </>
   );
 }
