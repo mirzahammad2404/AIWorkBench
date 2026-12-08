@@ -1,4 +1,4 @@
 import type { MetadataRoute } from "next";
 export default function robots(): MetadataRoute.Robots {
-  return { rules: { userAgent: "*", allow: "/" }, sitemap: "https://aiworkbenches.tech/sitemap.xml", host: "https://aiworkbenches.tech" };
+  return { rules: { userAgent: "*", allow: "/" }, sitemap: "https://aiworkbenches.tech/sitemap.xml" };
 }

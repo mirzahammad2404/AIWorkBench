@@ -1,6 +1,6 @@
-import { pageMetadata } from "@/lib/seo";
+import type { Metadata } from "next";
 import Link from "next/link";
-export const metadata = pageMetadata("Free AI Prompts by Role", "Copy ready AI prompts for content writers, students, employees, marketers, developers and job seekers, ready for ChatGPT, Gemini and Claude.", "/prompts");
+export const metadata: Metadata = { title: "Free AI Prompts", description: "Copy ready prompts for ChatGPT, Gemini and Claude, organized by role." };
 const PROMPTS = [
   ["Content writer hook bank", "Give me 10 hooks for a reel about [topic] for [audience]. Mix question, bold claim and number hooks. Each under 12 words."],
   ["Student exam explainer", "Explain [chapter] for class [level] in simple words. Add 3 examples, 5 likely exam questions with answers, and a one page revision summary."],
@@ -12,9 +12,9 @@ const PROMPTS = [
 export default function Page() {
   return (
     <section className="block wrap">
-      <p className="label">prompt library</p>
-      <h1 className="page-title">copy ready prompts by role.</h1>
-      <p className="lead">Replace the brackets, or run any prompt through the <Link href="/tools/prompt-enhancer" style={{ color: "var(--orange)" }}>free prompt analyzer</Link> first to catch red flags.</p>
+      <p className="label">Prompt library</p>
+      <h2>Copy ready prompts by role.</h2>
+      <p className="lead">Replace the brackets, or run any prompt through the <Link href="/tools/prompt-enhancer" style={{ color: "var(--orange)" }}>analyzer</Link> first to catch red flags.</p>
       <div className="gallery">
         {PROMPTS.map(([title, body]) => (
           <article key={title} className="card reveal"><span className="tag">free prompt</span>

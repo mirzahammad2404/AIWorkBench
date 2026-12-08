@@ -65,7 +65,7 @@ export default function Hero() {
       </h1>
       <p className="sub fade-up d2">free, no account, and it all stays in your browser. pick your role, paste a rough prompt, and get the red flags plus a structured prompt back.</p>
       <div className="hero-cta fade-up d3">
-        <Link className="btn btn-cream btn-lg" href="/tools/prompt-enhancer">try prompt enhancer <span aria-hidden>↗</span></Link>
+        <Link className="btn btn-primary btn-lg" href="/tools/prompt-enhancer">try prompt enhancer</Link>
         <Link className="btn btn-lg" href="/prompts">browse prompts</Link>
       </div>
     </section>

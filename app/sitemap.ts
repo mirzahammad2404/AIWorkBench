@@ -1,11 +1,8 @@
 import type { MetadataRoute } from "next";
+import { tools } from "@/lib/tools";
 export default function sitemap(): MetadataRoute.Sitemap {
   const base = "https://aiworkbenches.tech";
-  const pages: [string, number, "weekly" | "monthly"][] = [
-    ["", 1, "weekly"], ["/tools/prompt-enhancer", 0.95, "weekly"], ["/tools", 0.8, "weekly"],
-    ["/prompts", 0.8, "weekly"], ["/guides", 0.8, "weekly"], ["/about", 0.5, "monthly"],
-    ["/feedback", 0.4, "monthly"], ["/contact", 0.4, "monthly"],
-    ["/privacy", 0.3, "monthly"], ["/terms", 0.3, "monthly"], ["/disclaimer", 0.3, "monthly"],
-  ];
-  return pages.map(([p, priority, changeFrequency]) => ({ url: `${base}${p}`, lastModified: new Date(), changeFrequency, priority }));
+  const paths = ["", "/tools", "/prompts", "/guides", "/feedback", "/about", "/contact", "/privacy", "/terms", "/disclaimer",
+    ...tools.filter((t) => t.status === "live").map((t) => `/tools/${t.slug}`)];
+  return paths.map((p) => ({ url: `${base}${p}`, lastModified: new Date(), changeFrequency: "weekly", priority: p === "" ? 1 : 0.7 }));
 }
