@@ -1,6 +1,6 @@
 "use client";
 import Link from "next/link";
-import { usePathname, useRouter } from "next/navigation";
+import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 
 const LINKS = [
@@ -18,46 +18,41 @@ const POPUP = [
 ];
 export default function Navbar() {
   const path = usePathname();
-  const router = useRouter();
-  const [searchOpen, setSearchOpen] = useState(false);
-  const [q, setQ] = useState("");
   const [scrolled, setScrolled] = useState(false);
   useEffect(() => {
-    const on = () => {
-      setScrolled(window.scrollY > 24);
-      const el = document.getElementById("progress");
-      if (el) {
-        const h = document.documentElement;
-        const max = h.scrollHeight - h.clientHeight;
-        el.style.width = `${max > 0 ? (h.scrollTop / max) * 100 : 0}%`;
-      }
-    };
-    on(); window.addEventListener("scroll", on, { passive: true });
+    const on = () => setScrolled(window.scrollY > 16);
+    on();
+    window.addEventListener("scroll", on, { passive: true });
     return () => window.removeEventListener("scroll", on);
   }, []);
   const isActive = (href: string) => href === "/" ? path === "/" : path.startsWith(href);
   return (
     <>
-    <header className={`nav-shell ${scrolled ? "scrolled" : ""}`}>
-      <div className="nav-row">
-        <Link className="logo" href="/"><span className="logo-mark">a<span className="logo-dot">.</span></span>ai workbenches</Link>
-        <nav className="nav-pill" aria-label="main">
-          {LINKS.map((l) => (
-            <Link key={l.href} href={l.href} className={isActive(l.href) ? "active" : ""} aria-current={isActive(l.href) ? "page" : undefined}>{l.label}</Link>
-          ))}
-        </nav>
-        <div className="nav-right">
-          <span className="signin" style={{ color: "var(--muted)" }}>sign in</span>
-          <button className="icon-btn search-btn" aria-label="search" onClick={() => setSearchOpen(!searchOpen)}>⌕</button>
-          <Link className="btn btn-primary" href="/tools/prompt-enhancer">try free</Link>
+      <header className={`site-header ${scrolled ? "scrolled" : ""}`}>
+        <div className="header-row">
+          <Link className="logo" href="/" aria-label="ai workbenches home">
+            ai workbenches<span className="logo-dot">.</span>
+          </Link>
+          <nav className="header-links" aria-label="main">
+            {LINKS.map((l) => (
+              <Link
+                key={l.href}
+                href={l.href}
+                className={isActive(l.href) ? "active" : ""}
+                aria-current={isActive(l.href) ? "page" : undefined}
+              >
+                {l.label}
+              </Link>
+            ))}
+          </nav>
+          <div className="header-right">
+            <span className="signin">sign in</span>
+            <Link className="btn btn-cream header-cta" href="/tools/prompt-enhancer">
+              try free <span aria-hidden>↗</span>
+            </Link>
+          </div>
         </div>
-      </div>
-      <div className={`search-row ${searchOpen ? "open" : ""}`}>
-        <input type="text" placeholder="search, for example prompt enhancer"
-          value={q} onChange={(e) => setQ(e.target.value)}
-          onKeyDown={(e) => { if (e.key === "Enter") router.push(`/tools?q=${encodeURIComponent(q)}`); }} />
-      </div>
-    </header>
+      </header>
       <nav className="popup-nav" aria-label="mobile">
         {POPUP.map((l) => (
           <Link key={l.href} href={l.href} className={isActive(l.href) ? "active" : ""} aria-current={isActive(l.href) ? "page" : undefined}>
