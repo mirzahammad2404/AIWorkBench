@@ -12,8 +12,8 @@ const PROMPTS = [
 export default function Page() {
   return (
     <section className="block wrap">
-      <p className="label">Prompt library</p>
-      <h1 className="page-title">Copy ready prompts by role.</h1>
+      <p className="label">prompt library</p>
+      <h1 className="page-title">copy ready prompts by role.</h1>
       <p className="lead">Replace the brackets, or run any prompt through the <Link href="/tools/prompt-enhancer" style={{ color: "var(--orange)" }}>free prompt analyzer</Link> first to catch red flags.</p>
       <div className="gallery">
         {PROMPTS.map(([title, body]) => (

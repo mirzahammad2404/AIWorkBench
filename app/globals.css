@@ -127,7 +127,7 @@ h1,h2,h3{overflow-wrap:break-word}
 @keyframes wordIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 
 /* Lowercase UI, tasteshot style. Hero h1 keeps first letter uppercase as written. */
-.logo,.nav-pill a,.btn,.badge,h2,.card h3,.label,.tag,.step-label,.pill,footer,.faq summary,.popup-nav a{text-transform:lowercase}
+.logo,.nav-pill a,.nav-right,.signin,.search-row input,.btn,.badge,h2,.card h3,.label,.tag,.step-label,.pill,footer,.faq summary,.popup-nav a{text-transform:lowercase}
 .label,.tag,.step-label{letter-spacing:.12em}
 .logo-mark{font-family:var(--serif);font-weight:500;background:var(--cream);color:#111}
 .logo-dot{color:var(--orange)}
@@ -208,5 +208,5 @@ h1,h2,.lead{max-width:100%}
   .card{padding:20px 18px}
 }
 
-.page-title{font-family:var(--serif);font-weight:400;font-size:clamp(30px,4.5vw,44px);line-height:1.12;letter-spacing:-.015em;margin:0 0 14px;text-transform:lowercase;overflow-wrap:break-word}
+.page-title{font-family:var(--serif);font-weight:400;font-size:clamp(30px,4.5vw,44px);line-height:1.12;letter-spacing:-.015em;margin:0 0 14px;max-width:100%;text-align:left;text-transform:lowercase;overflow-wrap:break-word}
 @media(max-width:900px){.page-title{font-size:clamp(32px,8.6vw,42px)}}

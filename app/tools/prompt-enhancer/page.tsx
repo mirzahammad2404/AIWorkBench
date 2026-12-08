@@ -33,24 +33,12 @@ export default function Page() {
         faqJsonLd(FAQS),
         breadcrumbJsonLd([["Home", ""], ["Tools", "/tools"], ["Prompt Enhancer", "/tools/prompt-enhancer"]]),
       ]} />
-      <p className="label">Flagship tool · free</p>
-      <h1 id="enhancer-title" className="page-title">Free prompt enhancer and prompt analyzer</h1>
-      <p className="lead" style={{ marginBottom: 16 }}>
-        Weak answers usually start with a weak prompt. This free prompt enhancer works like a prompt checker for your
-        rough draft: pick one of 8 roles, state the expected output, paste your prompt or script, and the analyzer
-        flags the mistakes before rebuilding the structure. Content writers get hook, body and call to action checks
-        with 2 to 3 hook types. Students, employees, marketers, developers, business owners, teachers and job seekers
-        each get checks matched to their work.
-      </p>
-      <p className="lead" style={{ marginBottom: 28 }}>
-        Use it to improve ChatGPT prompts, Gemini prompts and Claude prompts without learning prompt engineering
-        first. Analysis runs in your browser, nothing is uploaded, and the final structured prompt is ready to copy.
-        New here? Start from our <Link href="/prompts" style={{ color: "var(--orange)" }}>free AI prompts by role</Link> or
-        read the <Link href="/guides" style={{ color: "var(--orange)" }}>prompt writing guides</Link>, then run your draft through the checker.
-      </p>
+      <p className="label">flagship tool · free</p>
+      <h1 id="enhancer-title" className="page-title">prompt enhancer</h1>
+      <p className="lead" style={{ marginBottom: 28 }}>pick your role, paste a rough prompt or script, and get the red flags plus a structured prompt back. free, no account, nothing uploaded.</p>
       <PromptAnalyzer />
       <article style={{ marginTop: 48 }}>
-        <h2>How the prompt checker improves your prompt</h2>
+        <h2>how the prompt checker improves your prompt</h2>
         <p className="lead">
           First the analyzer scores your draft out of 100 and lists red flags by severity, from a weak hook and a
           missing audience to vague words, missing numbers and no output format. Then it rebuilds the structure for
@@ -59,7 +47,7 @@ export default function Page() {
         </p>
       </article>
       <div className="faq" style={{ marginTop: 44 }} aria-label="prompt enhancer frequently asked questions">
-        <h2>Prompt enhancer questions</h2>
+        <h2>prompt enhancer questions</h2>
         {FAQS.map(([q, a]) => <details key={q}><summary>{q}</summary><p>{a}</p></details>)}
       </div>
     </section>

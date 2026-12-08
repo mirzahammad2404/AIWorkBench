@@ -10,8 +10,8 @@ const GUIDES = [
 export default function Page() {
   return (
     <section className="block wrap">
-      <p className="label">Guides</p>
-      <h1 className="page-title">Learn the structure, then use the tool.</h1>
+      <p className="label">guides</p>
+      <h1 className="page-title">learn the structure, then use the tool.</h1>
       <p className="lead">Short original guides that pair with the prompt enhancer.</p>
       <div className="grid2" style={{ marginTop: 30 }}>
         {GUIDES.map(([title, body]) => (
@@ -19,7 +19,7 @@ export default function Page() {
             <h3>{title}</h3><p style={{ marginTop: 10 }}>{body}</p></article>
         ))}
       </div>
-      <p style={{ marginTop: 28 }}><Link className="btn btn-primary" href="/tools/prompt-enhancer">Try the free prompt enhancer</Link></p>
+      <p style={{ marginTop: 28 }}><Link className="btn btn-primary" href="/tools/prompt-enhancer">try the free prompt enhancer</Link></p>
     </section>
   );
 }

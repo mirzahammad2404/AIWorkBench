@@ -7,8 +7,8 @@ export default function ToolsPage({ searchParams }: { searchParams: { q?: string
   const list = tools.filter((t) => !q || `${t.name} ${t.tagline} ${t.category}`.toLowerCase().includes(q));
   return (
     <section className="block wrap">
-      <p className="label">Flagship tool</p>
-      <h1 className="page-title">One tool, done properly.</h1>
+      <p className="label">flagship tool</p>
+      <h1 className="page-title">one tool, done properly.</h1>
       <p className="lead">For now AI Workbenches is the prompt analyzer and enhancer only. Free, no account, and your text stays on your device.</p>
       {q && <p className="notice" style={{ marginTop: 18 }}>Showing results for “{searchParams.q}”. <Link href="/tools" style={{ color: "var(--orange)" }}>Clear search</Link></p>}
       <div className="gallery">

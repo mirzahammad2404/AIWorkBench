@@ -47,7 +47,7 @@ export default function Navbar() {
           ))}
         </nav>
         <div className="nav-right">
-          <span className="signin" style={{ color: "var(--muted)" }}>sign in soon</span>
+          <span className="signin" style={{ color: "var(--muted)" }}>sign in</span>
           <button className="icon-btn search-btn" aria-label="search" onClick={() => setSearchOpen(!searchOpen)}>⌕</button>
           <Link className="btn btn-primary" href="/tools/prompt-enhancer">try free</Link>
         </div>
