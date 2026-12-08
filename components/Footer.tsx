@@ -5,13 +5,11 @@ export default function Footer() {
       <div className="wrap foot">
         <div>
           <p className="logo"><span className="logo-mark">W</span>ai workbenches</p>
-          <p style={{ marginTop: 12, maxWidth: 320 }}>Free browser tools and prompt help for everyday work. Nothing you type is uploaded.</p>
+          <p style={{ marginTop: 12, maxWidth: 320 }}>One flagship prompt enhancer for everyday work, free in your browser. Nothing you type is uploaded.</p>
         </div>
         <div><p className="label">Tools</p>
           <Link href="/tools/prompt-enhancer">Prompt Enhancer</Link>
-          <Link href="/tools/image-compressor">Image Compressor</Link>
-          <Link href="/tools/whatsapp-qr">WhatsApp QR</Link>
-          <Link href="/tools">All tools</Link>
+          <Link href="/tools">Tools</Link>
         </div>
         <div><p className="label">Learn</p>
           <Link href="/prompts">Prompts</Link>

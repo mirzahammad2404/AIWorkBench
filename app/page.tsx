@@ -1,20 +1,29 @@
 import Link from "next/link";
 import Hero from "@/components/Hero";
-import { tools } from "@/lib/tools";
 
 export default function Home() {
-  const names = tools.map((t) => t.name);
+  const roles = [
+    ["Content Writer", "Hook, body and CTA marked and rebuilt.", "Weak hook flagged, 3 hook types given"],
+    ["Student", "Clear questions with level and format.", "Missing chapter context flagged"],
+    ["Employee", "Briefs and updates a manager can act on.", "No deadline or owner flagged"],
+    ["Marketer", "Offer angles with audience and one CTA.", "Vague audience flagged"],
+    ["Developer", "Task, stack, constraints, expected output.", "Missing stack flagged"],
+    ["Business Owner", "Offers and next steps, ready to execute.", "No numbers or proof flagged"],
+    ["Teacher", "Lesson structure with examples and checks.", "Missing class level flagged"],
+    ["Job Seeker", "Cover notes led by real achievements.", "Generic opening flagged"],
+  ];
+  const names = roles.map((r) => r[0]);
   return (
     <>
       <Hero />
       <div className="wrap">
         <div className="gallery">
-          {tools.slice(0, 9).map((t, i) => (
-            <Link key={t.slug} href={`/tools/${t.slug}`} className={`card reveal ${i === 0 ? "tall" : ""}`}>
-              <span className="tag">{t.category} · {t.status === "live" ? "live" : "coming soon"}</span>
-              <h3>{t.name.toLowerCase()}</h3>
-              <p>{t.tagline}</p>
-              <div className="sample">{t.sample}</div>
+          {roles.map(([role, desc, sample], i) => (
+            <Link key={role} href="/tools/prompt-enhancer" className={`card reveal ${i === 0 ? "tall" : ""}`}>
+              <span className="tag">role · prompt enhancer</span>
+              <h3>{role}</h3>
+              <p>{desc}</p>
+              <div className="sample">{sample}</div>
             </Link>
           ))}
         </div>
@@ -60,7 +69,7 @@ export default function Home() {
         <div className="faq">
           {[
             ["Is everything free?", "Yes. The MVP has no paid tools and no account wall. A pro layer may come later for saved history and presets."],
-            ["Is my text uploaded?", "No. Analysis and tools run in your browser. Nothing is sent to a server."],
+            ["Is my text uploaded?", "No. Analysis runs in your browser. Nothing is sent to a server."],
             ["Is the analyzer using AI?", "It is rule based analysis built from prompt structure rules per role. That keeps it instant, private and free."],
             ["Which AI tools does it work with?", "ChatGPT, Gemini and Claude, plus image and video prompt structure."],
           ].map(([q, a]) => <details key={q}><summary>{q}</summary><p>{a}</p></details>)}

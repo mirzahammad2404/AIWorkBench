@@ -48,9 +48,9 @@ No select policy is created, so reports are readable only from the Supabase dash
 - Push to the production branch and Netlify deploys automatically.
 
 ## Pages
-Home, tools index, prompt enhancer flagship, nine utility tool pages, prompts, guides, feedback, about, contact, privacy, terms, disclaimer. Sitemap and robots are generated.
+Home, tools index, prompt enhancer flagship only for now, prompts, guides, feedback, about, contact, privacy, terms, disclaimer. Sitemap and robots are generated.
 
 ## Notes
 - Prompt analysis is rule based and runs in the browser. Nothing is uploaded.
-- Merge PDF is marked coming soon honestly until client side merging ships.
+- Other tools were removed for now at Hammad request, enhancer only.
 - Light theme, accounts, saved history and pro features come later, after MVP proof.

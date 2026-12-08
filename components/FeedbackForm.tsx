@@ -8,7 +8,7 @@ export default function FeedbackForm() {
   const [message, setMessage] = useState("");
   const [email, setEmail] = useState("");
   const [status, setStatus] = useState("");
-  const report = `Type: ${type}\nTool or page: ${page}\nMessage: ${message}\nEmail: ${email || "not given"}`;
+  const report = `Type: ${type}\nPage: ${page}\nMessage: ${message}\nEmail: ${email || "not given"}`;
 
   const submit = async () => {
     if (!message.trim()) { setStatus("Write a short message first."); return; }
@@ -25,10 +25,10 @@ export default function FeedbackForm() {
       <p className="notice">{supabaseConfigured ? "Reports save to our feedback table." : "Feedback storage is not connected yet. The form builds your report for copy or email, and says so plainly."}</p>
       <p className="step-label">Report type</p>
       <div className="pills">
-        {["Bug or error", "Suggestion", "Tool request", "Wrong result"].map((t) =>
+        {["Bug or error", "Suggestion", "Feature request", "Wrong result"].map((t) =>
           <button key={t} className={`pill ${type === t ? "on" : ""}`} onClick={() => setType(t)}>{t}</button>)}
       </div>
-      <p className="step-label">Tool or page</p>
+      <p className="step-label">Page</p>
       <input type="text" value={page} onChange={(e) => setPage(e.target.value)} placeholder="Example: Prompt Enhancer, or the page address" />
       <p className="step-label">What happened</p>
       <textarea value={message} onChange={(e) => setMessage(e.target.value)} placeholder="What did you expect, what happened instead, and steps to repeat it." />

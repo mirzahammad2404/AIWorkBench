@@ -6,9 +6,9 @@ import Reveal from "@/components/Reveal";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://aiworkbenches.tech"),
-  title: { default: "AI Workbenches: Free AI Prompt Tools and Utilities", template: "%s | AI Workbenches" },
-  description: "Free browser tools, a prompt analyzer and enhancer, QR generators, image tools and guides. Nothing you type is uploaded.",
-  openGraph: { title: "AI Workbenches", description: "Free tools that stay in your browser.", type: "website" },
+  title: { default: "AI Workbenches: Free Prompt Analyzer and Enhancer", template: "%s | AI Workbenches" },
+  description: "A free prompt analyzer and enhancer for 8 roles, plus prompts and guides. Nothing you type is uploaded.",
+  openGraph: { title: "AI Workbenches", description: "A free prompt enhancer that stays in your browser.", type: "website" },
 };
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
