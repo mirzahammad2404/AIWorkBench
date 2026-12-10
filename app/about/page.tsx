@@ -1,5 +1,5 @@
-import type { Metadata } from "next";
-export const metadata: Metadata = { title: "About", description: "AI Workbenches is a free prompt enhancer site built by Hammad Mustafa, a MERN stack and AI automation engineer from Faisalabad, Pakistan." };
+import { pageMeta } from "@/lib/seo";
+export const metadata = pageMeta("/about", "About AI Workbenches", "AI Workbenches is a free prompt enhancer built by Hammad Mustafa, a MERN stack and AI automation engineer from Faisalabad, Pakistan.");
 export default function Page() {
   return (
     <section className="block wrap">

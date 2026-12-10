@@ -1,6 +1,6 @@
-import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import FeedbackForm from "@/components/FeedbackForm";
-export const metadata: Metadata = { title: "Feedback and Error Reporting", description: "Report a bug, wrong result or feature request for AI Workbenches." };
+export const metadata = pageMeta("/feedback", "Feedback and Error Reporting", "Report a bug, a wrong prompt result or a feature request for the AI Workbenches prompt enhancer.");
 export default function Page() {
   return (
     <section className="block wrap">

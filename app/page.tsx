@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Hero from "@/components/Hero";
+import JsonLd from "@/components/JsonLd";
 
 export default function Home() {
   const roles = [
@@ -15,6 +16,12 @@ export default function Home() {
   const names = roles.map((r) => r[0]);
   return (
     <>
+      <JsonLd data={{ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: [
+        ["Is everything free?", "Yes. The MVP has no paid tools and no account wall."],
+        ["Is my text uploaded?", "No. Analysis runs in your browser. Nothing is sent to a server."],
+        ["Is the analyzer using AI?", "It is rule based analysis built from prompt structure rules per role. That keeps it instant, private and free."],
+        ["Which AI tools does it work with?", "The structured prompt works in ChatGPT, Gemini and Claude."],
+      ].map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) }} />
       <Hero />
       <div className="wrap">
         <div className="gallery">
@@ -48,7 +55,7 @@ export default function Home() {
           {[
             ["1. Pick your role", "Content writer, student, marketer, developer and more. Rules change per role."],
             ["2. Paste the rough version", "A prompt, a script, a cover note. Expected output first, so the tool steers toward your result."],
-            ["3. Fix the red flags", "Score, fixes, rebuilt structure and a copy ready prompt for ChatGPT, Gemini or Claude."],
+            ["3. Fix the red flags", "Structured prompt first, then red flags with fixes, ready to copy into ChatGPT, Gemini or Claude."],
           ].map(([t, d]) => <div key={t} className="card"><h3>{t}</h3><p>{d}</p></div>)}
         </div>
       </section>

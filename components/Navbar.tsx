@@ -1,6 +1,6 @@
 "use client";
 import Link from "next/link";
-import { usePathname, useRouter } from "next/navigation";
+import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 
 const LINKS = [
@@ -18,44 +18,43 @@ const POPUP = [
 ];
 export default function Navbar() {
   const path = usePathname();
-  const router = useRouter();
-  const [searchOpen, setSearchOpen] = useState(false);
-  const [q, setQ] = useState("");
   const [scrolled, setScrolled] = useState(false);
+  const [theme, setTheme] = useState<"light" | "dark">("light");
   useEffect(() => {
-    const on = () => {
-      setScrolled(window.scrollY > 24);
-      const el = document.getElementById("progress");
-      if (el) {
-        const h = document.documentElement;
-        const max = h.scrollHeight - h.clientHeight;
-        el.style.width = `${max > 0 ? (h.scrollTop / max) * 100 : 0}%`;
-      }
-    };
+    setTheme(document.documentElement.dataset.theme === "dark" ? "dark" : "light");
+    const on = () => setScrolled(window.scrollY > 24);
     on(); window.addEventListener("scroll", on, { passive: true });
     return () => window.removeEventListener("scroll", on);
   }, []);
+  const toggleTheme = () => {
+    const next = theme === "dark" ? "light" : "dark";
+    setTheme(next);
+    document.documentElement.dataset.theme = next;
+    try { localStorage.setItem("aw-theme", next); } catch {}
+  };
   const isActive = (href: string) => href === "/" ? path === "/" : path.startsWith(href);
   return (
     <>
     <header className={`nav-shell ${scrolled ? "scrolled" : ""}`}>
       <div className="nav-row">
         <Link className="logo" href="/"><span className="logo-mark">a<span className="logo-dot">.</span></span>ai workbenches</Link>
-        <nav className="nav-pill" aria-label="main">
+        <nav className="nav-links" aria-label="main">
           {LINKS.map((l) => (
-            <Link key={l.href} href={l.href} className={isActive(l.href) ? "active" : ""}>{l.label}</Link>
+            <Link key={l.href} href={l.href} className={isActive(l.href) ? "active" : ""} aria-current={isActive(l.href) ? "page" : undefined}>{l.label}</Link>
           ))}
         </nav>
         <div className="nav-right">
-          <span className="signin" style={{ color: "var(--muted)" }}>sign in soon</span>
-          <button className="icon-btn search-btn" aria-label="search" onClick={() => setSearchOpen(!searchOpen)}>⌕</button>
+          <span className="signin">sign in</span>
+          <button className="icon-btn theme-btn" onClick={toggleTheme}
+            aria-label={theme === "dark" ? "switch to light theme" : "switch to dark theme"} title="theme">
+            {theme === "dark" ? (
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" aria-hidden><circle cx="12" cy="12" r="4" /><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M19.1 4.9l-1.8 1.8M6.7 17.3l-1.8 1.8" /></svg>
+            ) : (
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11Z" /></svg>
+            )}
+          </button>
           <Link className="btn btn-primary" href="/tools/prompt-enhancer">try free</Link>
         </div>
-      </div>
-      <div className={`search-row ${searchOpen ? "open" : ""}`}>
-        <input type="text" placeholder="search, for example prompt enhancer"
-          value={q} onChange={(e) => setQ(e.target.value)}
-          onKeyDown={(e) => { if (e.key === "Enter") router.push(`/tools?q=${encodeURIComponent(q)}`); }} />
       </div>
     </header>
       <nav className="popup-nav" aria-label="mobile">

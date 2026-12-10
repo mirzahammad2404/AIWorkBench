@@ -1,5 +1,5 @@
-import type { Metadata } from "next";
-export const metadata: Metadata = { title: "Privacy Policy", description: "How AI Workbenches handles your data. Analysis runs in your browser and input is not uploaded." };
+import { pageMeta } from "@/lib/seo";
+export const metadata = pageMeta("/privacy", "Privacy Policy", "How AI Workbenches handles your data. Analysis runs in your browser and your input is not uploaded.");
 export default function Page() {
   return (
     <section className="block wrap">

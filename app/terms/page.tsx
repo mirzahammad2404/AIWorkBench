@@ -1,5 +1,5 @@
-import type { Metadata } from "next";
-export const metadata: Metadata = { title: "Terms of Service", description: "Terms for using the AI Workbenches prompt enhancer." };
+import { pageMeta } from "@/lib/seo";
+export const metadata = pageMeta("/terms", "Terms of Service", "Terms for using the free AI Workbenches prompt enhancer.");
 export default function Page() {
   return (
     <section className="block wrap">

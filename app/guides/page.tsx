@@ -1,6 +1,6 @@
-import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import Link from "next/link";
-export const metadata: Metadata = { title: "Guides", description: "Original guides on prompt structure, hooks and expected output." };
+export const metadata = pageMeta("/guides", "Prompt Writing Guides", "Short original guides on prompt structure, hooks, use case writing and privacy, to help you write better prompts.");
 const GUIDES = [
   ["Why your prompt gets weak answers", "Most weak answers start before the model replies. Vague words, no audience and no format force the AI to guess. Name the role, the audience, the expected output and one example, and the same model suddenly sounds smarter."],
   ["Hook, body, CTA in plain words", "A hook earns the next three seconds. The body pays the hook promise one idea at a time. The CTA asks for one action only. If any part is missing, the piece leaks attention."],

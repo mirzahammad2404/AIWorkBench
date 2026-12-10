@@ -1,5 +1,5 @@
-import type { Metadata } from "next";
-export const metadata: Metadata = { title: "Disclaimer", description: "AI Workbenches outputs are guidance, not professional advice." };
+import { pageMeta } from "@/lib/seo";
+export const metadata = pageMeta("/disclaimer", "Disclaimer", "AI Workbenches outputs are guidance, not professional advice. Review before publishing.");
 export default function Page() {
   return (
     <section className="block wrap">

@@ -1,5 +1,5 @@
-import type { Metadata } from "next";
-export const metadata: Metadata = { title: "Contact", description: "Reach AI Workbenches through the feedback page for bugs, tool requests and questions." };
+import { pageMeta } from "@/lib/seo";
+export const metadata = pageMeta("/contact", "Contact AI Workbenches", "Contact AI Workbenches about the free prompt enhancer through the feedback page.");
 export default function Page() {
   return (
     <section className="block wrap">
