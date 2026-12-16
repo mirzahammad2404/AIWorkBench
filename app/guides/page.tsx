@@ -1,12 +1,14 @@
 import { pageMeta } from "@/lib/seo";
+import { guides } from "@/lib/guides";
 import Link from "next/link";
-export const metadata = pageMeta("/guides", "Prompt Writing Guides", "Short original guides on prompt structure, hooks, use case writing and privacy, to help you write better prompts.");
-const GUIDES = [
-  ["Why your prompt gets weak answers", "Most weak answers start before the model replies. Vague words, no audience and no format force the AI to guess. Name the role, the audience, the expected output and one example, and the same model suddenly sounds smarter."],
-  ["Hook, body, CTA in plain words", "A hook earns the next three seconds. The body pays the hook promise one idea at a time. The CTA asks for one action only. If any part is missing, the piece leaks attention."],
-  ["Browser analysis and your privacy", "An analyzer that runs in your browser never receives your script. That matters for client work, exam notes and unpublished ideas. Check for upload wording before you trust any free tool."],
-  ["Expected output, the steering line", "Writing the exact result you want before the prompt is the strongest steering line you have. Format, length, audience and tone in one sentence beats ten adjectives."],
-];
+export const metadata = pageMeta("/guides", "Prompt Writing Guides", "Original guides on prompt structure, generic AI answers, hooks, expected output and privacy, to help you write better prompts.");
+
+function formatDate(iso: string): string {
+  const months = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+  const [year, month, day] = iso.split("-").map(Number);
+  return `${day} ${months[month - 1]} ${year}`;
+}
+
 export default function Page() {
   return (
     <section className="block wrap">
@@ -14,9 +16,15 @@ export default function Page() {
       <h2>Learn the structure, then use the tool.</h2>
       <p className="lead">Short original guides that pair with the prompt enhancer.</p>
       <div className="grid2" style={{ marginTop: 30 }}>
-        {GUIDES.map(([title, body]) => (
-          <article key={title} className="card reveal"><span className="tag">guide</span>
-            <h3>{title}</h3><p style={{ marginTop: 10 }}>{body}</p></article>
+        {guides.map((guide) => (
+          <Link key={guide.slug} href={`/guides/${guide.slug}`} className="card reveal">
+            <span className="tag">guide</span>
+            <h3>{guide.title}</h3>
+            <p style={{ marginTop: 10 }}>{guide.excerpt}</p>
+            <p className="article-card-meta">
+              <time dateTime={guide.date}>{formatDate(guide.date)}</time> · {guide.readingTime}
+            </p>
+          </Link>
         ))}
       </div>
       <p style={{ marginTop: 28 }}><Link className="btn btn-primary" href="/tools/prompt-enhancer">Try the analyzer</Link></p>

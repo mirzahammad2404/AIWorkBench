@@ -56,17 +56,17 @@ export default function Hero() {
   const platform = i % PLATFORM_NAMES.length;
   return (
     <section className="hero">
-      <span className="badge fade-up"><b>flagship</b> prompt enhancer, free</span>
+      <span className="badge fade-up"><b>flagship</b> Prompt enhancer, free</span>
       <h1 className="fade-up d1">Rough idea in,<br />
         <span className="accent rot" key={word}>{word}</span> out
         <span className="chip" title={PLATFORM_NAMES[platform]}>
           <span className="chip-inner" key={platform}><PlatformLogo index={platform} /></span>
         </span>
       </h1>
-      <p className="sub fade-up d2">free, no account, and it all stays in your browser. pick your role, paste a rough prompt, and get the red flags plus a structured prompt back.</p>
+      <p className="sub fade-up d2">Free, no account, and it all stays in your browser. Pick your role, paste a rough prompt, and get a ready-to-use structured prompt plus the red flags holding it back.</p>
       <div className="hero-cta fade-up d3">
-        <Link className="btn btn-primary btn-lg" href="/tools/prompt-enhancer">try prompt enhancer</Link>
-        <Link className="btn btn-lg" href="/prompts">browse prompts</Link>
+        <Link className="btn btn-primary btn-lg" href="/tools/prompt-enhancer">Try prompt enhancer</Link>
+        <Link className="btn btn-lg" href="/prompts">Browse prompts</Link>
       </div>
     </section>
   );

@@ -37,7 +37,7 @@ export default function Navbar() {
     <>
     <header className={`nav-shell ${scrolled ? "scrolled" : ""}`}>
       <div className="nav-row">
-        <Link className="logo" href="/"><span className="logo-mark">a<span className="logo-dot">.</span></span>ai workbenches</Link>
+        <Link className="logo" href="/"><span className="logo-mark"><svg viewBox="0 0 64 64" aria-hidden><path d="M14 20 24 46 32 28 40 46 50 20" fill="none" stroke="#7ED6DE" strokeWidth="7.5" strokeLinecap="round" strokeLinejoin="round" /></svg></span>ai workbenches</Link>
         <nav className="nav-links" aria-label="main">
           {LINKS.map((l) => (
             <Link key={l.href} href={l.href} className={isActive(l.href) ? "active" : ""} aria-current={isActive(l.href) ? "page" : undefined}>{l.label}</Link>

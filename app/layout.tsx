@@ -19,6 +19,7 @@ export const metadata: Metadata = {
     images: ["/opengraph-image"] },
   twitter: { card: "summary_large_image", title: "AI Workbenches, free prompt enhancer", description: "Rough idea in, ready prompts out. Free, in your browser.", images: ["/opengraph-image"] },
   robots: { index: true, follow: true },
+  icons: { icon: [{ url: "/icon.svg", type: "image/svg+xml" }] },
 };
 const themeScript = `(function(){try{var t=localStorage.getItem('aw-theme');if(t!=='dark'&&t!=='light'){t=window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.dataset.theme=t;}catch(e){document.documentElement.dataset.theme='light';}})();`;
 export default function RootLayout({ children }: { children: React.ReactNode }) {
@@ -27,7 +28,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <head><script dangerouslySetInnerHTML={{ __html: themeScript }} /></head>
       <body>
         <JsonLd data={{ "@context": "https://schema.org", "@type": "WebSite", name: "AI Workbenches", url: "https://aiworkbenches.tech",
-          publisher: { "@type": "Person", name: "Hammad Mustafa", sameAs: ["https://www.linkedin.com/in/hammad-mustafa-69b264385/"] } }} />
+          publisher: { "@type": "Person", name: "Hammad Mustafa", sameAs: ["https://www.linkedin.com/in/hammad-mustafa-69b264385/", "https://github.com/mirzahammad2404"] } }} />
         <Navbar />
         <main>{children}</main>
         <Footer />
