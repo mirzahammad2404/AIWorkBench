@@ -19,6 +19,124 @@ export type Guide = {
 
 export const guides: Guide[] = [
   {
+    "slug": "common-prompt-mistakes",
+    "title": "Common Prompt Mistakes That Make AI Answers Worse",
+    "description": "Ten common prompt mistakes that make AI answers vague, padded, or unusable, each with a weak prompt, the fix, and a stronger version you can copy.",
+    "excerpt": "Most weak AI answers trace back to a short list of prompt mistakes. Here is the checklist, with a weak and fixed version of each one.",
+    "date": "2026-12-16",
+    "readingTime": "6 min read",
+    "keyword": "common prompt mistakes",
+    "sections": [
+      {
+        "heading": "The short answer",
+        "paragraphs": [
+          "Most bad AI answers are not caused by a bad model. They are caused by a prompt that leaves out the reader, the real material, or the shape of the finished answer, then asks for quality with words like good, engaging, or professional. The ten mistakes below cover almost every weak answer people complain about. Each one is quick to check in your own prompt, and each fix takes one line. Work through the list before you blame the tool, because in most cases the answer improves the moment the prompt stops asking the model to guess."
+        ]
+      },
+      {
+        "heading": "Mistake 1: asking for a topic instead of a deliverable",
+        "paragraphs": [
+          "Help me with marketing names a subject, not a finished piece of work. With no deliverable, the model writes an overview, and overviews are padded by nature. Ask for the thing itself, with edges. Three subject lines, a 120 word follow up email, or a checklist for sending a proposal can all be judged and used. A topic cannot."
+        ],
+        "list": [
+          "Weak: Help me with pricing.",
+          "Fixed: Give me three ways to price a logo package for a small cafe, with the risk of each, in a short table."
+        ]
+      },
+      {
+        "heading": "Mistake 2: no reader named",
+        "paragraphs": [
+          "Advice changes completely depending on who reads it. A first time freelancer, an experienced shop owner, and a student need different examples, different vocabulary, and different warnings. When the reader is missing, the model blends all three into one safe middle answer that fits none of them well. One plain line naming the reader, what they already know, and what they do next fixes more than any clever phrasing."
+        ],
+        "list": [
+          "Weak: Write tips for getting clients.",
+          "Fixed: Write tips for a new logo designer with no reviews yet, messaging local cafes this week."
+        ]
+      },
+      {
+        "heading": "Mistake 3: vague quality words with no rule behind them",
+        "paragraphs": [
+          "Good, viral, engaging, and professional feel like instructions, but they carry almost no information. The model cannot see the standard in your head, so it aims at an average version of engaging, which is why so many answers open the same way. Replace each quality word with a rule you could check. Open with the reader problem in one sentence. No sentence over twenty words. No exclamation marks. Rules can be followed. Adjectives can only be guessed at."
+        ]
+      },
+      {
+        "heading": "Mistake 4: hiding the real material",
+        "paragraphs": [
+          "Your draft, your numbers, your deadline, and your constraints exist only in your head unless you paste them in. Without them, the model can only repeat public knowledge, which is the part you could have found in a search result. Paste the real material and ask for work on that material. Give the email and ask for a tighter version. Give the exam date and the topics you keep missing, then ask for a plan. Remove names, account details, and confidential client material before pasting."
+        ],
+        "list": [
+          "Weak: Make my email better.",
+          "Fixed: Here is my follow up email. Cut it to 90 words, keep the price and the Friday deadline, and end with one clear question."
+        ]
+      },
+      {
+        "heading": "Mistake 5: no format, length, or order",
+        "paragraphs": [
+          "When format is open, the model uses its house style, a friendly opening, several sections, balanced points, and a summary. It reads smoothly and buries the one line you needed. State the format in the prompt. A table, a numbered list, five options ranked by effort, or a script with timed sections. Add a length limit and say what must come first. These small instructions replace the default template with yours."
+        ]
+      },
+      {
+        "heading": "Mistake 6: four jobs in one prompt",
+        "paragraphs": [
+          "Research, ideas, a full draft, and a final polish in a single prompt usually produces a shallow version of each. The answer looks complete, which hides the fact that none of it is ready to use. Split the work. Ask for options first, choose one yourself, then ask for a draft of the chosen option, then a revision pass against a short checklist. Your choices between steps are part of the quality, not a delay to it."
+        ]
+      },
+      {
+        "heading": "Mistake 7: no example of what good looks like",
+        "paragraphs": [
+          "One short example carries more information than a paragraph of description. A past email that worked, a post in the voice you want, or even a rough structure sketch tells the model the pattern to match. Without an example, it uses its own default pattern, and defaults are what generic means. Pair one good example with one clear avoid rule, such as no long warm up paragraph, and editing time drops sharply."
+        ]
+      },
+      {
+        "heading": "Mistake 8: contradictory instructions",
+        "paragraphs": [
+          "Short but detailed, formal but friendly, simple but cover everything. Contradictions force the model to pick a side quietly, and it rarely picks the side you wanted. When two instructions clash, rank them. Say the word limit matters more than covering every point, or that a direct tone matters more than sounding warm. A ranked instruction is usable. A contradiction is a coin toss."
+        ]
+      },
+      {
+        "heading": "Mistake 9: asking the model to invent your facts",
+        "paragraphs": [
+          "Prompts that ask for your results, your prices, your experience, or your customer stories invite invention, because the model has no access to them and will fill the gap with plausible detail. That detail then ends up in a proposal or a post with your name on it. Supply every fact that carries your name, and tell the model to mark anything it does not know as a bracket you will fill in. Honest placeholders beat confident guesses."
+        ],
+        "list": [
+          "Weak: Write a post about the results I got for clients.",
+          "Fixed: Write a post using only this result, a same day reply to new enquiries. Mark any other claim as a bracket for me to fill."
+        ]
+      },
+      {
+        "heading": "Mistake 10: retrying instead of diagnosing",
+        "paragraphs": [
+          "When an answer disappoints, most people press regenerate or add please be more specific and hope. That rerolls the same missing information. Diagnose instead. Is the reader named. Is there a deliverable. Did you paste the real material. Is the format fixed. Are vague adjectives standing in for rules. Is one prompt doing four jobs. In most weak answers, two or three items from this list are missing, and fixing those is faster than starting over."
+        ]
+      },
+      {
+        "heading": "The two minute checklist",
+        "paragraphs": [
+          "Before sending an important prompt, read it once against this list. Reader named. Deliverable clear. Real material pasted, with private details removed. Format, length, and order stated. Quality words replaced with rules. One job, not four. Example included where voice matters. Instructions ranked where they clash. Your facts supplied by you. If the prompt passes those checks, the answer usually needs light editing rather than a rewrite.",
+          "If you want the check done for you, paste the rough prompt into the prompt enhancer on this site. It rebuilds the prompt into a structured version with a role, a task, context, and format, and flags weak spots such as a missing audience or an open ended format. The choices stay yours. The structure simply stops the model guessing on your behalf. For the framework behind the rebuild, read the structured prompt template guide, and for the symptom version of this problem, read why ChatGPT gives generic answers."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What is the most common prompt mistake?",
+        "a": "Asking for a topic instead of a deliverable, with no reader named. Those two omissions together force an overview aimed at everyone, which is the shape most generic answers take."
+      },
+      {
+        "q": "Do longer prompts fix these mistakes?",
+        "a": "Only when the extra words add real information, such as your draft, your limits, or an example. A long prompt full of vague adjectives and repeated instructions can make the answer worse. Aim for complete, not long."
+      },
+      {
+        "q": "Should I use a role in every prompt?",
+        "a": "A role helps when it changes the vocabulary, examples, or standards in the answer, such as a pricing coach for freelancers. It adds little for simple factual questions. Use it where the point of view matters."
+      },
+      {
+        "q": "How do I stop the model inventing facts about me?",
+        "a": "Supply the facts yourself and instruct the model to mark anything unknown as a bracket for you to fill in. Never ask it to write your results, prices, or experience from nothing."
+      }
+    ]
+  },
+  {
     slug: "why-chatgpt-gives-generic-answers",
     title: "Why ChatGPT Gives Generic Answers, and How to Fix It",
     description: "ChatGPT sounds generic when your prompt leaves the audience, context, and format open. Learn the seven common causes and the exact fix for each one, with before and after prompts.",

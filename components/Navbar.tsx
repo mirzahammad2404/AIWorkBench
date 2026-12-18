@@ -19,40 +19,24 @@ const POPUP = [
 export default function Navbar() {
   const path = usePathname();
   const [scrolled, setScrolled] = useState(false);
-  const [theme, setTheme] = useState<"light" | "dark">("light");
   useEffect(() => {
-    setTheme(document.documentElement.dataset.theme === "dark" ? "dark" : "light");
     const on = () => setScrolled(window.scrollY > 24);
     on(); window.addEventListener("scroll", on, { passive: true });
     return () => window.removeEventListener("scroll", on);
   }, []);
-  const toggleTheme = () => {
-    const next = theme === "dark" ? "light" : "dark";
-    setTheme(next);
-    document.documentElement.dataset.theme = next;
-    try { localStorage.setItem("aw-theme", next); } catch {}
-  };
   const isActive = (href: string) => href === "/" ? path === "/" : path.startsWith(href);
   return (
     <>
     <header className={`nav-shell ${scrolled ? "scrolled" : ""}`}>
       <div className="nav-row">
-        <Link className="logo" href="/"><span className="logo-mark"><svg viewBox="0 0 64 64" aria-hidden><path d="M14 20 24 46 32 28 40 46 50 20" fill="none" stroke="#7ED6DE" strokeWidth="7.5" strokeLinecap="round" strokeLinejoin="round" /></svg></span>ai workbenches</Link>
+        <Link className="logo logo-icon-only" href="/" aria-label="ai workbenches home"><span className="logo-mark"><svg viewBox="0 0 64 64" aria-hidden><path d="M14 20 24 46 32 28 40 46 50 20" fill="none" stroke="#7ED6DE" strokeWidth="7.5" strokeLinecap="round" strokeLinejoin="round" /></svg></span></Link>
         <nav className="nav-links" aria-label="main">
           {LINKS.map((l) => (
             <Link key={l.href} href={l.href} className={isActive(l.href) ? "active" : ""} aria-current={isActive(l.href) ? "page" : undefined}>{l.label}</Link>
           ))}
         </nav>
         <div className="nav-right">
-          <span className="signin">sign in</span>
-          <button className="icon-btn theme-btn" onClick={toggleTheme}
-            aria-label={theme === "dark" ? "switch to light theme" : "switch to dark theme"} title="theme">
-            {theme === "dark" ? (
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" aria-hidden><circle cx="12" cy="12" r="4" /><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M19.1 4.9l-1.8 1.8M6.7 17.3l-1.8 1.8" /></svg>
-            ) : (
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11Z" /></svg>
-            )}
-          </button>
+          <span className="signin">sign in soon</span>
           <Link className="btn btn-primary" href="/tools/prompt-enhancer">try free</Link>
         </div>
       </div>
