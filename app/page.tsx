@@ -28,7 +28,7 @@ export default function Home() {
           {roles.map(([role, desc, sample], i) => (
             <Link key={role} href="/tools/prompt-enhancer" className={`card reveal ${i === 0 ? "tall" : ""}`}>
               <span className="tag">role · prompt enhancer</span>
-              <h3>{role}</h3>
+              <h2 className="card-title">{role}</h2>
               <p>{desc}</p>
               <div className="sample">{sample}</div>
             </Link>
@@ -51,6 +51,7 @@ export default function Home() {
 
       <section className="block wrap reveal">
         <p className="label">How it works</p>
+        <h2>Three steps, under a minute.</h2>
         <div className="grid3">
           {[
             ["1. Pick your role", "Content writer, student, marketer, developer and more. Rules change per role."],
@@ -62,6 +63,7 @@ export default function Home() {
 
       <section className="block wrap reveal">
         <p className="label">Made for daily work</p>
+        <h2>Built for the work you do daily.</h2>
         <div className="grid3">
           {[
             ["Creators", "Hooks that stop the scroll, scripts with a body that holds and one clear CTA."],
@@ -81,6 +83,7 @@ export default function Home() {
 
       <section className="block wrap reveal">
         <p className="label">Questions</p>
+        <h2>Before you paste.</h2>
         <div className="faq">
           {[
             ["Is everything free?", "Yes. The MVP has no paid tools and no account wall. A pro layer may come later for saved history and presets."],

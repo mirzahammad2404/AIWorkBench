@@ -56,7 +56,7 @@ export default function Hero() {
   const platform = i % PLATFORM_NAMES.length;
   return (
     <section className="hero">
-      <span className="badge fade-up"><b>flagship</b> Prompt enhancer, free</span>
+      <span className="badge badge-outline fade-up">free <span aria-hidden="true">·</span> private <span aria-hidden="true">·</span> in your browser</span>
       <h1 className="fade-up d1">Rough idea in,<br />
         <span className="accent rot" key={word}>{word}</span> out
         <span className="chip" title={PLATFORM_NAMES[platform]}>
