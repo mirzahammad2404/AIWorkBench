@@ -717,3 +717,7 @@ section.block h2{margin:10px 0 18px}
   .badge.badge-outline{transition:none}
   .badge.badge-outline:hover{transform:none}
 }
+
+/* SEO page title, 2026-12-26: h1 promoted from h2, visually identical to section.block h2. */
+section.block h1.page-title{font-family:var(--serif);font-weight:400;font-size:clamp(32px,4.2vw,44px);line-height:1.1;letter-spacing:-.028em;text-align:center;text-transform:lowercase;margin:10px 0 18px;max-width:none}
+@media(max-width:900px){section.block h1.page-title{font-size:clamp(31px,8.4vw,40px)}}

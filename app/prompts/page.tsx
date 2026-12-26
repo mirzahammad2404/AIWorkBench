@@ -13,7 +13,7 @@ export default function Page() {
   return (
     <section className="block wrap">
       <p className="label">Prompt library</p>
-      <h2>Copy ready prompts by role.</h2>
+      <h1 className="page-title">Copy ready prompts by role.</h1>
       <p className="lead">Replace the brackets, or run any prompt through the <Link href="/tools/prompt-enhancer" style={{ color: "var(--accent)" }}>analyzer</Link> first to catch red flags.</p>
       <div className="gallery">
         {PROMPTS.map(([title, body]) => (
@@ -21,6 +21,7 @@ export default function Page() {
             <h3>{title.toLowerCase()}</h3><div className="sample">{body}</div></article>
         ))}
       </div>
+      <p className="lead" style={{ marginTop: 28 }}>Want these prompts to land first time? Read <Link href="/guides/how-to-write-better-ai-prompts" style={{ color: "var(--accent)" }}>how to write better AI prompts</Link>, then check your draft against the <Link href="/guides/common-prompt-mistakes" style={{ color: "var(--accent)" }}>common prompt mistakes</Link> before you send it.</p>
     </section>
   );
 }

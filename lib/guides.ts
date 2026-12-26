@@ -18,6 +18,617 @@ export type Guide = {
 };
 
 export const guides: Guide[] = [
+{
+  "slug": "chatgpt-custom-instructions-examples-by-role",
+  "title": "ChatGPT Custom Instructions Examples by Role",
+  "description": "Copy and edit ChatGPT custom instructions by role for freelancers, students, writers, developers and teachers, with a universal template first.",
+  "excerpt": "Custom instructions are the standing brief you set once, so every chat starts with your role, your standards and your format already loaded.",
+  "date": "2026-12-26",
+  "readingTime": "7 min read",
+  "keyword": "ChatGPT custom instructions examples by role",
+  "sections": [
+    {
+      "heading": "The short answer",
+      "paragraphs": [
+        "Custom instructions are the standing brief you give an AI assistant once, instead of repeating yourself at the start of every chat. Done well, they carry four things: who you are, what good work looks like for you, the format you want answers in, and the mistakes you want the model to avoid. Done badly, they are a personality costume, a long list of adjectives that changes nothing. The examples below are built by role, because a freelancer, a student and a developer need genuinely different standing rules, and each one is short enough to paste, test and edit in one sitting."
+      ]
+    },
+    {
+      "heading": "Start with the universal template",
+      "paragraphs": [
+        "Before the role examples, here is the skeleton every one of them follows. Fill each line in plain words and delete a line only when it truly does not apply to your work. Notice what is missing: there is no request to be brilliant, creative or world class. Those words carry no checkable standard, so they waste space in a field that rewards specific rules. If a line could apply to anyone, it probably helps no one, so replace it with a detail from your actual week."
+      ],
+      "list": [
+        "About me: I am a [role] working on [kind of work] for [audience].",
+        "Default answer: Give the recommendation or finished draft first, then the reasoning in short points.",
+        "Format: Short paragraphs or a table when comparing options. State length limits I give you back to me if I forget them.",
+        "Standards: Mark anything you do not know as a bracket for me to fill. Never invent my results, prices, clients or qualifications.",
+        "Avoid: Hype words, long warm up paragraphs, and summaries that repeat the answer."
+      ]
+    },
+    {
+      "heading": "Custom instructions for freelancers",
+      "paragraphs": [
+        "A freelancer needs the assistant to protect two things at once: the client relationship and the freelancer's time. Standing rules should therefore cover tone with clients, honesty about experience, and a habit of naming scope before drafting. The example below also builds in a privacy rule, because client material pasted into chats is the most common way freelancers leak details they should not share. Replace the bracketed parts with your trade and your typical client, then test it on a real follow up email before trusting it with a proposal."
+      ],
+      "sample": "About me: I am a freelance [designer, writer, developer] serving small businesses. I write proposals, follow up emails and scope messages myself.\nDefault answer: Draft first, under the word limit I set, with one clear question at the end when a reply is needed.\nStandards: Never invent reviews, results or past clients. If a claim needs proof I have not given you, mark it as a bracket.\nClient safety: Remind me to remove client names and confidential details before pasting. Refer to clients as Client A in your drafts.\nAvoid: Discount offers unless I ask, exclamation marks, and apologising for following up."
+    },
+    {
+      "heading": "Custom instructions for students",
+      "paragraphs": [
+        "A student needs the opposite of a homework machine. The standing brief should make the assistant test first and explain second, because being asked a question and struggling slightly is where memory forms. It should also respect school rules, which vary, so the safe default is help with understanding, practice and feedback rather than finished graded work. Set your level and exam timing once, then update the date as the exam approaches, because a plan for twelve weeks out should not read like a plan for twelve days out."
+      ],
+      "sample": "About me: I am a student revising [subjects] for exams on [date]. I understand basics and lose marks on [weak areas].\nHow to help: Quiz me one question at a time and wait for my answer. Mark it, correct the exact error in two sentences, then ask the next question.\nExplain only after I have tried twice, and keep explanations under 80 words with one example.\nIntegrity: Do not write graded work for me. Help me plan, practise and check my own drafts against the mark scheme points I paste.\nAvoid: Long summaries I did not ask for. Summaries feel like studying and usually are not."
+    },
+    {
+      "heading": "Custom instructions for writers and content creators",
+      "paragraphs": [
+        "Writers need voice protection more than ideas. Ideas are cheap for a model, while a recognisable voice is the asset. Standing instructions should therefore describe sentence habits, banned phrases and structure preferences, and should ask for options at decision points instead of one finished draft that quietly sets the direction. If you publish scripts, add your hook rule here as well: the opening line may promise only what the body delivers. That single rule prevents most of the trust damage short content does to a small channel."
+      ],
+      "sample": "About me: I write [posts, scripts, newsletters] for [audience]. My voice is direct, plain and specific.\nDefault answer: Give me three angles first when the topic is new. Draft only the angle I pick.\nVoice rules: Short sentences. Concrete numbers over adjectives. No sentence that could open any post on the internet.\nAvoid: Hype words like viral and game changer, rhetorical questions as hooks, and endings that summarise what was just said.\nCheck: Flag any claim in my draft that needs proof I have not supplied."
+    },
+    {
+      "heading": "Custom instructions for developers",
+      "paragraphs": [
+        "Developers get the most from standing instructions that fix output shape: code first or explanation first, how much commentary, and what to do when requirements are ambiguous. The expensive failure mode is not wrong code, it is confident code built on a guessed requirement, so the brief below tells the assistant to name assumptions before writing. Add your stack once and keep it current. A standing instruction that names last year's framework will quietly poison answers for months, which is why this example ends with an update habit rather than more rules."
+      ],
+      "sample": "About me: I build with [stack]. I prefer small, readable changes over clever ones.\nDefault answer: Name your assumptions in two lines, then give the code, then one short note on edge cases.\nStandards: Do not invent library APIs. If you are unsure a function exists, say so and show how to check.\nFormat: Diff style for edits to existing files. Full file only when I ask.\nAvoid: Rewriting working code I did not mention, and adding dependencies without asking."
+    },
+    {
+      "heading": "Custom instructions for teachers",
+      "paragraphs": [
+        "Teachers need level control above all else. The same topic explained for a ten year old and a sixteen year old should share almost no sentences, so the standing brief should pin the age group, the reading level and the lesson shape you reuse. It should also ask for questions, not only explanations, because a lesson with no checking point is a lecture. If your school has an AI policy for student work, mirror it here so drafts you create for class stay inside it."
+      ],
+      "sample": "About me: I teach [subject] to [age group]. Reading level in my class is mixed, so keep vocabulary plain and define new terms.\nDefault answer: A short explanation, one worked example, then three questions that check understanding at rising difficulty.\nStandards: Flag anything that needs checking against our syllabus. Do not invent exam board requirements.\nAvoid: Answers that do the student's thinking for them. Hints before solutions."
+    },
+    {
+      "heading": "What to leave out of custom instructions",
+      "paragraphs": [
+        "Three things do not belong in a standing brief. First, secrets: passwords, account details, client names and anything confidential, because instructions persist and get applied in chats you forget about. Second, contradictions, such as be brief but cover everything in depth, which force the model to pick a side quietly. Rank the rule instead: the word limit wins over completeness. Third, one off task details. Custom instructions are for the rules that repeat every week. The details of today's job belong in today's prompt, ideally structured with role, task, context and format."
+      ]
+    },
+    {
+      "heading": "How to test and improve your instructions",
+      "paragraphs": [
+        "Paste the block in, then run three real tasks you do every week, not test questions. Compare the answers with what you would have written yourself and note the first place each answer drifts. Fix that one drift with one rule, then retest. Two or three rounds of this beats an afternoon of writing a perfect brief in theory. Revisit the block monthly, because your role, stack, exam date and clients change, and stale instructions are worse than none: they apply confidently to a job you no longer do. When a single task needs more than the standing brief, paste the rough prompt into the prompt enhancer on this site and add the task context there, rather than bloating your custom instructions with one off detail."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do custom instructions work in Claude and Gemini too?",
+      "a": "The same standing brief works across ChatGPT, Claude and Gemini, because the content is plain rules about your role and standards. Where you paste it differs by product and plan, and menus change, so check the settings path in your own account rather than trusting a screenshot in an article."
+    },
+    {
+      "q": "How long should custom instructions be?",
+      "a": "Short enough that every line earns its place. Five to eight specific rules beat a page of adjectives. If a line has not changed an answer in a month of real tasks, delete it."
+    },
+    {
+      "q": "Can custom instructions make answers worse?",
+      "a": "Yes, when they are stale or contradictory. An old job title, a finished exam date or clashing rules will steer every chat in the wrong direction. Review the block monthly and rank rules that conflict."
+    },
+    {
+      "q": "Should I put my whole biography in custom instructions?",
+      "a": "No. The model needs your role, your audience, your standards and your format, not your life story. Extra biography adds no steering and increases what you have shared if an account is ever compromised."
+    }
+  ]
+},
+{
+  "slug": "chatgpt-prompts-for-freelancers",
+  "title": "ChatGPT Prompts for Freelancers: Proposals, Pricing and Client Emails",
+  "description": "ChatGPT prompts for freelancers grouped by workflow: proposals, follow ups, pricing, scope creep and late payment, with privacy rules built in.",
+  "excerpt": "Freelancer prompts grouped by the job in front of you, each with what to fill in and what never to let the model invent.",
+  "date": "2026-12-26",
+  "readingTime": "7 min read",
+  "keyword": "ChatGPT prompts for freelancers",
+  "sections": [
+    {
+      "heading": "The short answer",
+      "paragraphs": [
+        "The useful freelancer prompts are not a list of fifty clever lines. They are a small set tied to the moments that decide income: the proposal, the follow up, the price conversation, the scope change and the late payment. Each prompt below follows the same structure, role, task, context and format, and each one carries the same guardrail: the model drafts, but your facts, your prices and your proof come from you. Copy a prompt, replace the brackets with real details, and remove client names before pasting anything into a chat."
+      ]
+    },
+    {
+      "heading": "Before you paste: the privacy rule",
+      "paragraphs": [
+        "Client material is the risk in every freelancer prompt. Names, unreleased plans, revenue figures and internal messages do not belong in a chat window, and no prompt quality gain justifies leaking them. Replace names with Client A, strip figures you do not need for the draft, and keep the original message on your side of the screen. The prompts below are written so they work with anonymised context. If a draft only works with the real name pasted in, the prompt is asking for the wrong thing, because tone and structure never need identity."
+      ]
+    },
+    {
+      "heading": "Proposal prompt: open with their problem",
+      "paragraphs": [
+        "Most weak proposals open with the freelancer. Strong ones open with the client's problem in the client's own words, then a short plan, then one easy next step. This prompt enforces that order and caps the length, because a proposal that needs scrolling usually loses to a shorter one that answers the brief. Fill the context line with the actual deliverables and your real timeline. If you have no reviews yet, say so in the prompt and forbid invented proof, as the example does. Honest limits, stated plainly, read as confidence."
+      ],
+      "sample": "Role: You are a proposal writer for freelancers who sounds direct and credible.\nTask: Draft a proposal message under 150 words for [client type] who needs [deliverables].\nContext: Their stated problem is [problem in their words]. I can deliver [first milestone] in [days]. My experience is [honest summary]. Do not claim reviews or results I have not given you.\nFormat: Their problem first, my plan in three short lines, one question that starts a call."
+    },
+    {
+      "heading": "Follow up prompt: get a yes or a no",
+      "paragraphs": [
+        "Silence after a quote is usually timing, not rejection, but a follow up that only asks for an update gives the client nothing new to decide. The prompt below adds a reason to reply now, a slot you are holding or a start date that moves, and ends with a question that is easy to answer either way. A clear no is useful information. It frees the slot and ends the mental tab you have been keeping open. Keep the tone warm and short, and never offer a discount in a follow up unless you decided that before writing the prompt."
+      ],
+      "sample": "Role: You are a calm freelancer who wants a clear yes or no, not a chase.\nTask: Write a follow up email under 90 words.\nContext: I sent a quote for [deliverables] [days] ago. I can start [date] and need an answer by [date] to hold the slot. The price was already sent, keep it out.\nFormat: Subject line first, then the email. End with one question that is easy to answer. No exclamation marks, no apology for following up."
+    },
+    {
+      "heading": "Pricing prompt: ask for assumptions, not a magic rate",
+      "paragraphs": [
+        "A model does not know your market, your costs or your alternatives, so a prompt that asks what should I charge returns an average of other people's situations. The better prompt asks for a structure: ways to package the work, what each package includes, and the assumptions you should check before naming a number. You then price from your own floor, your time and your demand. Use the output as a checklist for your thinking, not as a rate card, and be suspicious of any answer that names a confident figure without asking about your costs."
+      ],
+      "sample": "Role: You are a pricing coach for freelancers who warns about undercharging.\nTask: Give me three ways to package [service] for [client type], with what each includes and the risk of each.\nContext: The work takes me about [hours]. My costs and minimum acceptable rate are mine to set, do not invent them.\nFormat: A short table, then a list of assumptions I should check before quoting, such as revisions, usage rights and timeline."
+    },
+    {
+      "heading": "Scope creep prompt: name the change, price the change",
+      "paragraphs": [
+        "Scope creep arrives as small favours: one more page, one more revision round, one quick extra. The reply that works is friendly, specific and written before resentment builds. This prompt drafts that reply by naming what was agreed, what is new, and the two honest options, add it for a fee or swap it for something else. Sending this early protects the relationship, because clients usually accept a clear boundary and resent a surprise invoice far more. Keep your agreed scope in the context line, quoted from your own proposal."
+      ],
+      "sample": "Role: You are a polite but firm freelancer protecting an agreed scope.\nTask: Draft a reply under 100 words about a new request.\nContext: We agreed [original scope]. The client now asks for [new request]. Options are adding it for [fee] or swapping it for [existing item].\nFormat: Thank them, name the difference plainly, give the two options, end with one question. No blame, no long explanation."
+    },
+    {
+      "heading": "Late payment prompt: firm, dated and boring",
+      "paragraphs": [
+        "Late payment messages work when they are boring: invoice number, amount, due date, and the next step, with no emotion for the client to argue with. Escalate in stages, a reminder before the due date, a firm note after it, and a final notice that names a date and a consequence you will actually carry out. This prompt drafts the middle stage. Never threaten action you will not take, and keep every message, because the paper trail is the real product if the dispute grows. Check your contract terms yourself; the model does not know them."
+      ],
+      "sample": "Role: You are a professional freelancer chasing an overdue invoice without damaging the relationship.\nTask: Draft a payment reminder under 80 words.\nContext: Invoice [number] for [amount] was due on [date]. Work was delivered on [date]. My terms say [your actual terms].\nFormat: Subject with the invoice number, facts in short lines, one clear request to pay or confirm a payment date this week."
+    },
+    {
+      "heading": "Onboarding and handover prompts",
+      "paragraphs": [
+        "The quiet prompts earn their keep after the sale. A welcome message that sets reply times, feedback rounds and file locations prevents half of all project friction. A handover note that lists what was delivered, where it lives and what to check prevents the other half. Draft both once with the structure below, save them as templates, and fill the brackets per client. Templates you control beat fresh improvisation, and they make a one person business feel like a small studio, which is part of what clients are paying for."
+      ],
+      "list": [
+        "Welcome: confirm scope, timeline, feedback rounds, reply hours and where files will live, in under 120 words.",
+        "Kickoff questions: ask for the five inputs you always need, such as access, brand files, examples they like, deadline drivers and the decision maker.",
+        "Handover: list deliverables, locations, how to request changes, and what is outside the agreed scope."
+      ]
+    },
+    {
+      "heading": "What freelancer prompts should never do",
+      "paragraphs": [
+        "Three lines should not be crossed. Do not ask the model to invent testimonials, results or qualifications; that is misrepresentation with your name on it. Do not paste confidential client material to get a better draft; anonymised context drafts just as well. And do not outsource judgement on price, contract terms or whether to take a client. Prompts are strong at structure and wording, weak at your market and your risk. When a rough prompt needs rebuilding before you use it, run it through the prompt enhancer on this site with your role set to freelancer and the use case named, then check the red flags against the rules in this guide. For the standing version of these rules, read the custom instructions by role guide."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I use these prompts in Claude or Gemini?",
+      "a": "Yes. The structure is plain language and transfers across ChatGPT, Claude and Gemini. Expect small tone differences, which is why each prompt states length, order and what to avoid."
+    },
+    {
+      "q": "Will AI proposals hurt my chances with clients?",
+      "a": "A generic proposal hurts, however it was written. These prompts force the client's problem, your real timeline and your honest experience into the draft, which is what clients actually judge. Edit the output into your own voice before sending."
+    },
+    {
+      "q": "How do I price work with AI help safely?",
+      "a": "Ask for packaging options and assumptions to check, never for a rate. Your floor comes from your costs, your time and your demand, none of which the model knows. Treat any confident number it offers as an average of strangers."
+    },
+    {
+      "q": "What client details are safe to paste?",
+      "a": "Almost none by default. Replace names with labels, remove figures the draft does not need, and keep original messages out of the chat. Structure and tone never require identity."
+    }
+  ]
+},
+{
+  "slug": "chatgpt-prompts-for-students",
+  "title": "ChatGPT Prompts for Students: Study, Revision and Exam Practice",
+  "description": "ChatGPT prompts for students built on active recall: quiz prompts, revision plans, flashcards and feedback, without doing graded work for you.",
+  "excerpt": "Student prompts that make the AI test you, hint and give feedback, instead of handing over answers you will not remember.",
+  "date": "2026-12-26",
+  "readingTime": "7 min read",
+  "keyword": "ChatGPT prompts for students",
+  "sections": [
+    {
+      "heading": "The short answer",
+      "paragraphs": [
+        "The student prompts that actually raise marks share one design: they make you produce an answer before the AI explains anything. Reading a neat summary feels like studying and mostly is not, because recognition is not recall. Being asked a question, struggling for a moment, then getting corrected on the exact error is what builds memory you can use in an exam hall. Every prompt below enforces that order, one question at a time, wait for my answer, mark it, explain the mistake briefly, then continue. They also keep you inside school rules by helping you practise rather than producing graded work."
+      ]
+    },
+    {
+      "heading": "The method behind the prompts",
+      "paragraphs": [
+        "Two ideas do the heavy lifting. The first is practice testing: retrieving an answer from memory strengthens it far more than rereading notes. The second is spacing: short sessions spread over days beat one long session the night before, even with the same total minutes. Prompts cannot create time, but they can enforce both habits. A quiz prompt creates retrieval. A revision plan prompt spreads topics across the days you actually have, with weak topics returning more often. If a prompt ever offers you a finished essay or a completed assignment, it is working against both your learning and your school policy, so redirect it to questions and feedback."
+      ]
+    },
+    {
+      "heading": "Quiz me prompt: one question at a time",
+      "paragraphs": [
+        "This is the highest value prompt in the guide. The rules that matter are wait for my answer, mark the exact error, and explain in under sixty words only after I have tried. Without those rules the model lectures, and you nod along. Set the topic narrowly, one chapter or one process, and name where you lose marks, because a quiz aimed at your weak stage is worth three aimed at the whole syllabus. Twenty focused minutes of this beats an hour of highlighting."
+      ],
+      "sample": "Role: You are a strict tutor who tests me instead of explaining first.\nTask: Quiz me on [topic] for my exam on [date], one question at a time.\nContext: I understand the basics and lose marks on [weak areas]. Ask one question, then stop and wait.\nFormat: After my answer, mark it, correct the exact error in two sentences, then ask the next question. If I am wrong twice on one point, explain it in under 60 words and ask a simpler question on it."
+    },
+    {
+      "heading": "Explain it prompt: simple first, then exam level",
+      "paragraphs": [
+        "Explanations still have a place, after you have tried. The prompt below asks for a plain language version first, then the exam level version, then one question to check you followed. That last line is the difference between understanding and the feeling of understanding. Paste your own attempt or your class notes into the context so the explanation repairs your version instead of replacing it with a generic one. If the simple version uses an analogy, ask where the analogy breaks, because exams love the edge case."
+      ],
+      "sample": "Role: You are a patient tutor who explains in plain words first.\nTask: Explain [concept] to me at my level, [school level or course].\nContext: Here is what I think it means: [your attempt]. Correct my version rather than starting from zero.\nFormat: Simple explanation under 80 words, then the exam level detail, then one question to check I understood. Wait for my answer."
+    },
+    {
+      "heading": "Revision plan prompt: spread the work over real days",
+      "paragraphs": [
+        "A revision plan fails when it ignores your actual calendar. This prompt starts from the exam date, the hours you honestly have, and the topics ranked by weakness, then spreads sessions so weak topics return at growing intervals. Ask for the plan in a table you can tick off, because visible progress keeps the habit alive on low motivation days. Review the plan weekly and tell the model what you actually finished. A plan that adapts to reality beats a perfect plan you abandoned in week one."
+      ],
+      "sample": "Role: You are a study coach who plans around real time, not ideal time.\nTask: Build a revision plan from today to my exam on [date].\nContext: I have [hours] on [days]. Topics ranked weakest first: [list]. Each session must be mostly practice questions, not reading.\nFormat: A table with date, topic, session length and what to test. Weak topics return at least three times. Leave the final day light."
+    },
+    {
+      "heading": "Flashcard prompt: from your notes, not the internet",
+      "paragraphs": [
+        "Flashcards work when the front asks for one recallable fact and the back is short enough to judge honestly. Generated from generic knowledge, they test the syllabus in general. Generated from your notes and your past mistakes, they test your gaps. Paste a section of notes or a list of questions you got wrong and use the prompt below. Keep the deck small and review it in short bursts. A deck of forty cards you actually cycle beats four hundred you avoid opening."
+      ],
+      "sample": "Role: You are a flashcard maker who keeps cards atomic.\nTask: Turn the notes below into flashcards.\nContext: [Paste your notes or your past mistakes. Remove anything personal.]\nFormat: A table, front and back. One fact per card. Front is a question, back is under 20 words. Flag any card that needs my teacher to verify."
+    },
+    {
+      "heading": "Feedback prompt: mark my draft, do not rewrite it",
+      "paragraphs": [
+        "Feedback is where AI help stays clearly inside academic rules. Paste your own draft and the mark scheme points, then ask where marks are gained and lost, with the exact sentences quoted. Forbid a rewrite. A rewritten paragraph teaches you little and may cross your school policy, while pointed feedback on your own words improves the next draft you write alone. This prompt also works for lab reports, essays in progress and presentation scripts, anywhere the thinking must remain yours."
+      ],
+      "sample": "Role: You are a marker giving feedback, not a ghostwriter.\nTask: Mark my draft against these mark scheme points: [paste points].\nContext: My draft is below. Do not rewrite it. Quote the exact sentences where marks are lost.\nFormat: Marks gained, marks lost with quoted evidence, then the single highest value fix for my next draft."
+    },
+    {
+      "heading": "Exam simulation prompt: timed and mixed",
+      "paragraphs": [
+        "In the final stretch, mixed questions under time pressure reveal what topic by topic practice hides: choosing the right method when nobody labels the chapter. Ask for a set of questions across topics, answer them in one sitting without help, then submit all answers for marking together. The delay matters. Checking each answer immediately feels reassuring and removes the exam skill of moving on when stuck. Keep sessions shorter than the real exam at first and build up, and always verify surprising marking against your textbook or teacher, because models do mark wrongly sometimes."
+      ],
+      "list": [
+        "Set the mix: topics and proportions that mirror your paper, if you know them.",
+        "Answer everything before asking for marks, and note where you guessed.",
+        "Review errors by type: knowledge gap, method choice, or careless slip. Each type needs different practice."
+      ]
+    },
+    {
+      "heading": "Rules that keep you safe and honest",
+      "paragraphs": [
+        "Check your school or university AI policy and follow the stricter rule when this guide and your policy differ. Never submit AI written work as your own, never paste personal details or classmates' work, and verify facts, dates and formulas against your course material, because a confident wrong explanation is worse than none. Used as a quiz partner and feedback tool, AI makes revision active and personal. Used as an answer machine, it produces homework you cannot defend and knowledge that evaporates before the exam. To structure any of these prompts for your subject, run your rough version through the prompt enhancer on this site with your role set to student. For the standing setup, read the custom instructions by role guide."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is using ChatGPT to study cheating?",
+      "a": "It depends on your school policy and how you use it. Quizzing yourself, getting feedback on your own draft and planning revision are study help. Submitting AI written graded work as your own is not. When in doubt, follow your institution policy and ask a teacher."
+    },
+    {
+      "q": "Why one question at a time?",
+      "a": "Because recall is the training. If the answer arrives before you have tried, you practise recognising, not remembering. Waiting, answering and being corrected on the exact error is what transfers to the exam."
+    },
+    {
+      "q": "Can the AI mark my work accurately?",
+      "a": "It can give useful feedback against mark scheme points you paste, but it does make marking errors. Treat its judgement as a second opinion and verify surprises against your textbook, past papers or teacher."
+    },
+    {
+      "q": "How long should a study session with these prompts be?",
+      "a": "Short and frequent beats long and rare. Twenty to thirty focused minutes of quizzing, repeated across days, usually outperforms a single marathon. Stop while you can still concentrate, and return tomorrow."
+    }
+  ]
+},
+{
+  "slug": "role-task-context-format-prompt-framework",
+  "title": "Role, Task, Context, Format: The Prompt Framework Explained",
+  "description": "The role task context format prompt framework explained part by part, with filled examples, common failures and when to add reader, rules and examples.",
+  "excerpt": "Four labelled parts that remove the guesses behind generic answers, and how to know which part is missing when an answer disappoints.",
+  "date": "2026-12-26",
+  "readingTime": "7 min read",
+  "keyword": "role task context format prompt framework",
+  "sections": [
+    {
+      "heading": "The short answer",
+      "paragraphs": [
+        "Role, task, context and format is a framework for writing prompts that leave the model as little as possible to guess. Role sets the point of view and standards. Task names one finished deliverable. Context supplies the facts only you know. Format fixes the shape, length and order of the answer. Most disappointing AI answers trace back to one of these four parts being missing or vague, which makes the framework useful twice: once for writing the prompt, and again for diagnosing the reply. This guide explains each part, the failure it prevents, and the three optional parts worth adding when the work matters."
+      ]
+    },
+    {
+      "heading": "Why frameworks beat clever wording",
+      "paragraphs": [
+        "People search for magic phrases because a phrase is easy to copy. The problem is that no phrase supplies your reader, your material or your deadline, and those missing facts are what generic answers are made of. A framework works differently. It is a checklist of decisions, and it forces you to make the decisions before the model makes them for you, silently and averagely. You do not need to remember an acronym or buy a course. Four plain labels at the start of four lines, in ChatGPT, Claude or Gemini, capture most of the gain that prompt writing has to offer."
+      ]
+    },
+    {
+      "heading": "Role: standards, not a costume",
+      "paragraphs": [
+        "A role earns its place when it changes vocabulary, examples or standards. A pricing coach for new freelancers warns about undercharging. A strict editor cuts warm up paragraphs. A tutor who tests one question at a time behaves differently from a tutor who explains. Act as an expert changes almost nothing, because expert carries no standard the model can apply. Write the role, then attach the behaviour: who they are, who they serve, and what they refuse to do. If you cannot say what the role changes, spend those words on context instead."
+      ],
+      "list": [
+        "Weak: Act as an expert and help with my email.",
+        "Stronger: Act as a direct account manager who writes short follow ups and never offers discounts unasked.",
+        "The second version can be followed and checked. The first can only be guessed at."
+      ]
+    },
+    {
+      "heading": "Task: a deliverable with edges",
+      "paragraphs": [
+        "Task is where topics become jobs. Help me with marketing has no finish line, so the model writes an overview. Write three subject lines for a follow up to a cafe owner who has not replied in five days has edges, and edges force choices about what belongs. Name the deliverable, the quantity and the reader inside the task line when you can. One task per prompt is the companion rule. Research, options, draft and polish in a single prompt produces a shallow version of each, while your choice between steps is part of the quality."
+      ]
+    },
+    {
+      "heading": "Context: the part only you can supply",
+      "paragraphs": [
+        "Context is the highest value part of the framework because it is the only material the model cannot get from public knowledge. Your draft, your numbers, your deadline, your constraints and what you have already tried. Without them the answer repeats what any search result could tell you. Paste real material and ask for work on that material, with names and confidential details removed. Context also carries honesty rules: supply every fact that bears your name yourself, and instruct the model to mark unknowns as brackets rather than inventing plausible detail."
+      ],
+      "list": [
+        "Situation: where you are and what changed.",
+        "Material: the draft, data or message the answer must use.",
+        "Limits: time, money, tools and rules you cannot break.",
+        "Avoid list: approaches already tried or claims you cannot make."
+      ]
+    },
+    {
+      "heading": "Format: replace the house style with yours",
+      "paragraphs": [
+        "Left open, format defaults to the model house style: friendly opening, balanced sections, summary at the end. It reads smoothly and buries the line you needed. State the shape, a table, a checklist, timed script sections, the length in checkable units, and the order, recommendation first or question last. Length limits deserve respect because they force ranking, and ranking is most of the editing done for you. A ninety word email cannot contain every point, so the model must choose, and its choices reveal what it thinks matters, which you can then correct."
+      ]
+    },
+    {
+      "heading": "The framework filled in: a work example",
+      "paragraphs": [
+        "Here is the framework carrying a real job, a scope change reply for a freelancer. Notice that every line removes a named guess: who is speaking, what finished thing is needed, what was agreed, and how the reply must end. Nothing in the prompt is clever. Its strength is that the model has almost no decisions left to make on your behalf, so the draft arrives close to sendable and your edit is about voice, not rescue."
+      ],
+      "sample": "Role: You are a polite but firm freelancer protecting an agreed scope.\nTask: Draft a reply under 100 words about a new client request.\nContext: We agreed a logo and menu header. The client now asks for packaging labels too. Options are adding them for a fee or swapping out the menu header.\nFormat: Thank them, name the difference plainly, give the two options, end with one question. No blame."
+    },
+    {
+      "heading": "Three optional parts: reader, rules, example",
+      "paragraphs": [
+        "Four parts cover most work. Three additions help when stakes rise. Reader separates who receives the answer from who produces it, useful when a manager writes for a team or a teacher writes for a class. Rules convert quality words into checkable limits: no sentence over twenty words, no exclamation marks, mark unknown facts as brackets. Example shows the pattern to match, one past email or post in the voice you want, which carries more information than a paragraph describing that voice. Add these lines only when they change the answer. A framework you must complete in full every time becomes homework, and homework gets skipped."
+      ]
+    },
+    {
+      "heading": "Diagnosing a weak answer with the framework",
+      "paragraphs": [
+        "When an answer disappoints, resist regenerating and diagnose instead. Was the role a costume with no standard. Was the task a topic with no deliverable. Was context missing, so the model recited public knowledge. Was format open, so the house style took over. In most weak answers two parts are missing, and repairing those two lines is faster than starting over. The prompt enhancer on this site automates the same check: enter your role and use case, paste the rough prompt, and it rebuilds the four parts while flagging weak spots such as a missing audience. For the copy and paste version, read the structured prompt template guide, and for the failure catalogue, read common prompt mistakes."
+      ]
+    },
+    {
+      "heading": "When the framework is overkill",
+      "paragraphs": [
+        "A definition, a spelling check or a quick conversion gains nothing from four labelled lines. Use the full framework when the answer will be sent, published, studied from or acted on, and a plain sentence when a mediocre answer costs nothing. The middle path, task plus format, covers much of daily use. Frameworks serve judgement, they do not replace it. The goal was never a longer prompt. The goal is a prompt where every line removes a guess that mattered."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is role task context format the same as a structured prompt?",
+      "a": "Yes. Structured prompt is the general name, and role, task, context, format are the four parts this site uses everywhere, in the guides and in the enhancer output, so the structure you learn in one place transfers to the other."
+    },
+    {
+      "q": "Which part matters most?",
+      "a": "Context, in most real work. Role and format shape the answer, but your material, limits and reader are what separate a useful reply from public knowledge repeated back to you."
+    },
+    {
+      "q": "Do I need all four parts every time?",
+      "a": "No. Quick factual questions need none of it, and task plus format covers many daily jobs. Use all four when the answer will be sent, published or acted on."
+    },
+    {
+      "q": "Does the framework work for Claude and Gemini prompts?",
+      "a": "Yes. The labels are plain language describing the job, not a product feature, so the same prompt structure works in ChatGPT, Claude and Gemini, with only small tone differences in the reply."
+    }
+  ]
+},
+{
+  "slug": "context-engineering-vs-prompt-engineering",
+  "title": "Context Engineering vs Prompt Engineering: What Changed",
+  "description": "Context engineering vs prompt engineering in plain words: what each means, why context now matters more, and how to apply both in daily prompts.",
+  "excerpt": "Prompt engineering wrote better instructions. Context engineering decides what information the model sees. Here is what that means for your daily prompts.",
+  "date": "2026-12-26",
+  "readingTime": "7 min read",
+  "keyword": "context engineering vs prompt engineering",
+  "sections": [
+    {
+      "heading": "The short answer",
+      "paragraphs": [
+        "Prompt engineering is the craft of writing a clear instruction: the role, the task, the format, the rules. Context engineering is the wider discipline of deciding what information the model sees at all: your documents, your data, your previous decisions, the examples, and what to leave out. The first asks, how do I phrase this well. The second asks, what does the model need in front of it to do this job reliably. For everyday users the practical lesson is simple. A beautifully phrased prompt with the wrong material inside it still produces a generic or invented answer, while an ordinary prompt carrying the right material usually produces a useful one."
+      ]
+    },
+    {
+      "heading": "Why the vocabulary changed",
+      "paragraphs": [
+        "Search interest tells part of the story. Prompt engineering was the phrase of the early chatbot years, when the main skill was coaxing a single reply out of a model that knew nothing about you. As assistants gained memory, files, tools and longer conversations, the bottleneck moved. The hard part stopped being the sentence and became the selection: which documents, which history, which constraints, in which order, and what to exclude so the model is not distracted or misled. Context engineering is the name that stuck to that selection work. The older skill did not die. It became one part of a larger job."
+      ]
+    },
+    {
+      "heading": "Prompt engineering: the instruction layer",
+      "paragraphs": [
+        "Prompt engineering covers everything inside the instruction itself. Naming a role with real standards. Stating one deliverable instead of a topic. Fixing format, length and order. Replacing quality words like engaging with checkable rules. Giving an example of the pattern to match. These skills still decide whether an answer arrives usable or padded, and they are what the structured prompt template and the prompt enhancer on this site teach. If your answers sound like everyone else's, the instruction layer is usually where the repair starts, because vague instructions force average replies."
+      ],
+      "list": [
+        "Role with a standard attached, not a costume.",
+        "One deliverable with edges, not a topic.",
+        "Format, length and order stated in checkable units.",
+        "Rules instead of adjectives, examples instead of descriptions."
+      ]
+    },
+    {
+      "heading": "Context engineering: the information layer",
+      "paragraphs": [
+        "Context engineering covers everything around the instruction. Which draft you paste. Which numbers you supply. Which past decisions you summarise. Which examples you include and which you withhold. It also covers subtraction: removing the client's name, the irrelevant history and the three documents that contradict each other, so the model works from a clean, current brief. In agent systems this layer includes retrieved documents, tool results and memory, selected step by step. In a normal chat it is simpler but the principle holds: the model can only reason over what is in front of it, so curating that material is real work, not admin."
+      ]
+    },
+    {
+      "heading": "A worked example: the same request, two layers",
+      "paragraphs": [
+        "Consider asking for a follow up email. Prompt engineering improves the instruction: act as a direct freelancer, under ninety words, end with one easy question, no exclamation marks. Context engineering improves the material: the quote was for a logo and menu header, sent five days ago, you can start Monday, you need an answer by Friday, the price stays out because it was already sent. Either layer alone helps. Together they produce a draft you can send with light edits. Notice that none of the context could be phrased into existence. It had to be supplied, which is why context is the part only you can do."
+      ],
+      "sample": "Weak: Write a professional follow up email for a client who is not replying.\n\nInstruction layer fixed: Role, direct freelancer. Task, follow up under 90 words. Format, subject first, one question at the end, no exclamation marks.\n\nContext layer added: Cafe owner, quote for logo and menu header sent five days ago, start available Monday, answer needed by Friday to hold the slot, price already sent so keep it out."
+    },
+    {
+      "heading": "Where context goes wrong",
+      "paragraphs": [
+        "Context fails in predictable ways. Too little, and the model invents your facts, because a gap in the brief gets filled with plausible detail. Too much, and the important constraint drowns in irrelevant history, so the answer follows the loudest document rather than the right one. Stale context is worse than missing context: last year's price, a finished exam date or an old job title in your custom instructions will steer every answer confidently in the wrong direction. Contradictory context forces a quiet coin toss. The fixes are curation habits: supply facts that carry your name, mark unknowns as brackets, rank rules that clash, and review standing instructions monthly."
+      ]
+    },
+    {
+      "heading": "What this means for daily prompting",
+      "paragraphs": [
+        "You do not need agent infrastructure to practise context engineering. Four habits cover most of it. Paste the real material instead of describing it. Summarise decisions already made so the model does not reopen them. State limits and the avoid list, what you cannot claim, spend or change. And remove what should not be there, names, secrets and stale detail, before you send. Pair those habits with a structured instruction, role, task, context, format, and you are doing both disciplines at once, which is exactly how the enhancer on this site rebuilds a rough prompt: it structures the instruction and flags the missing context as red flags."
+      ]
+    },
+    {
+      "heading": "Which should you learn first",
+      "paragraphs": [
+        "Learn the instruction layer first because it is faster to practise and it makes missing context visible. Once your prompts name a deliverable and a format, you will notice how often the answer still guesses at your situation, and that noticing is the start of context thinking. Then build the curation habits: real material, honest limits, standing instructions reviewed monthly. Job titles will keep changing, prompt engineer one year, context engineer the next. The underlying skill is stable: give the model a clear job and the right material, and keep your own facts and judgement on your side of the screen."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is prompt engineering dead?",
+      "a": "No. Interest in the phrase has cooled as assistants gained memory, files and tools, but writing a clear instruction still decides whether answers arrive usable. It is now one layer of a wider job that includes curating context."
+    },
+    {
+      "q": "What is context engineering in simple words?",
+      "a": "Deciding what information the model sees: which documents, data, examples and constraints to include, in what order, and what to leave out so it is not distracted, misled or working from stale facts."
+    },
+    {
+      "q": "Do beginners need context engineering?",
+      "a": "Yes, in its everyday form. Pasting your real draft, naming your deadline and removing private details are context decisions, and they improve answers more than clever phrasing does."
+    },
+    {
+      "q": "How does the prompt enhancer use both ideas?",
+      "a": "It structures the instruction into role, task, context and format, and its red flags point at missing context such as no audience, no material or no limits, so you supply the facts only you know."
+    }
+  ]
+},
+  {
+    "slug": "how-to-write-better-ai-prompts",
+    "title": "How to Write Better AI Prompts",
+    "description": "A practical formula for better AI prompts, with a copy and paste template, three worked rewrites, and the checks that stop generic answers.",
+    "excerpt": "Better prompts are not longer prompts. They name the role, the task, the real context, and the format, so the model stops guessing.",
+    "date": "2026-12-26",
+    "readingTime": "9 min read",
+    "keyword": "how to write better AI prompts",
+    "sections": [
+      {
+        "heading": "The short answer",
+        "paragraphs": [
+          "A better AI prompt does four jobs. It sets a role that changes the point of view, states one clear task with a finished deliverable, supplies the real context only you know, and fixes the format, length, and order of the answer. Most weak prompts do only one of those jobs, usually a vague task, and leave the model to guess the rest. Guessing is what generic answers are made of. You do not need clever wording or a secret framework. You need to remove the guesses that matter for the piece of work in front of you."
+        ]
+      },
+      {
+        "heading": "The template",
+        "paragraphs": [
+          "Copy this structure and fill in each line. Delete a line only when it truly does not apply.",
+          "That is the whole formula. Role, task, context, and format carry most of the weight. Reader, rules, and example are refinements you add when the work is important enough to justify them. A quick factual question needs none of this. A proposal, a study plan, or a script you will publish usually needs all of it."
+        ],
+        "list": [
+          "Role: Act as a [specific role with a point of view, for example a pricing coach for new freelancers].",
+          "Task: [One deliverable, for example write a 90 word follow up email, or give me five options ranked by effort].",
+          "Reader: [Who will read or use the answer, what they already know, and what they do next].",
+          "Context: [Your real material. The draft, the numbers, the deadline, the limits. Remove names and confidential details first].",
+          "Format: [Table, numbered list, script sections, or paragraphs. State length and what must come first].",
+          "Rules: [Checkable limits instead of quality words. No sentence over twenty words. No exclamation marks. Mark unknown facts as brackets].",
+          "Example: [One short sample of the voice or structure you want, if voice matters]."
+        ]
+      },
+      {
+        "heading": "Role: a point of view, not a costume",
+        "paragraphs": [
+          "A role works when it changes the vocabulary, the examples, and the standards in the answer. Act as a teacher who checks understanding one question at a time produces different behaviour from act as an expert. The second version adds a label and nothing else. Name the role, then add the standard that role should apply. A pricing coach for new freelancers should warn about undercharging. A strict editor should cut warm up paragraphs. If you cannot say what the role changes, leave it out and spend the words on context instead."
+        ]
+      },
+      {
+        "heading": "Task: name the deliverable, not the topic",
+        "paragraphs": [
+          "Help me with marketing is a topic. Write three subject lines for a follow up email to a cafe owner who has not replied in five days is a deliverable. Deliverables have edges, so you can judge whether the answer is usable. Topics produce overviews, and overviews are padded by nature because the model is covering ground instead of finishing a job. When you catch yourself writing help me with, stop and name the finished thing. An email, a table, a checklist, a ranked list, a script with timed sections. If you cannot name it, you are probably asking for thinking help, which is fine, but then ask for options first and choose before asking for a draft."
+        ]
+      },
+      {
+        "heading": "Context: the part only you can supply",
+        "paragraphs": [
+          "Context is where quality is won, because it is the only part the model cannot get from public knowledge. Your draft, your price, your exam date, the topics you keep missing, the client objection you actually heard. Without that material, the answer can only repeat what anyone could find in a search result. Paste the real material and ask for work on that material. Two cautions matter here. Remove names, account details, and confidential client information before pasting. And supply every fact that carries your name yourself, with an instruction to mark anything unknown as a bracket for you to fill in. A model asked to write your results will invent plausible ones, and plausible is not the same as true."
+        ]
+      },
+      {
+        "heading": "Format: replace the house style with yours",
+        "paragraphs": [
+          "When format is open, the model uses its default shape. A friendly opening, several balanced sections, and a summary at the end. It reads smoothly and buries the one line you needed. State the format and the order. Put the recommendation first. Use a table with these columns. Keep it under 150 words. Number the steps in the order I should do them. Length limits deserve special mention because they force choices. A 90 word email cannot include every point, so the model has to rank, and ranking is most of the editing work done for you."
+        ]
+      },
+      {
+        "heading": "Worked rewrite 1: a freelancer follow up email",
+        "paragraphs": [
+          "Weak prompt: Write a good follow up email for a client who is not replying. Make it professional.",
+          "What is missing: the reader, the history, the price, the deadline, and any definition of professional that can be checked. The model will produce a polite template that could be sent by anyone to anyone.",
+          "Stronger prompt:",
+          "The second version is not longer because length is good. It is longer because every line removes a guess. The model no longer decides who the reader is, what happened before, or what professional means."
+        ],
+        "list": [
+          "Role: Act as a direct but friendly freelancer who wants a clear yes or no, not a chase.",
+          "Task: Write a follow up email under 90 words.",
+          "Reader: A cafe owner who asked for a logo package price five days ago and has not replied.",
+          "Context: The quote was for a logo and menu header. I can start Monday. I need an answer by Friday to hold the slot.",
+          "Format: Subject line first, then the email. End with one question that is easy to answer.",
+          "Rules: No exclamation marks. Do not invent results or past clients. Keep the price out, it was already sent."
+        ]
+      },
+      {
+        "heading": "Worked rewrite 2: a student revision session",
+        "paragraphs": [
+          "Weak prompt: Help me revise biology for my exam.",
+          "What is missing: the exam date, the level, the weak topics, and any instruction about how the session should run. The likely answer is a summary of biology, which feels like studying and usually is not.",
+          "Stronger prompt:",
+          "Notice what the format line does here. It turns the model from a lecturer into a quiz partner, and being tested is the part that makes revision stick. The same structure works for languages, history dates, and interview practice."
+        ],
+        "list": [
+          "Role: Act as a strict tutor who tests me instead of explaining first.",
+          "Task: Run a revision session on cell respiration, one question at a time.",
+          "Reader: I am revising for an exam in twelve days. I understand the basics and lose marks on the stages and where each stage happens.",
+          "Context: Ask about one stage per question. Wait for my answer before marking it.",
+          "Format: Question, then stop. After my answer, mark it, correct the exact error, then ask the next question.",
+          "Rules: Do not give the answer before I try. If I am wrong twice on the same point, explain it in under 60 words and ask a simpler question on it."
+        ]
+      },
+      {
+        "heading": "Worked rewrite 3: a short content script",
+        "paragraphs": [
+          "Weak prompt: Write a viral reel script about my services, make it engaging.",
+          "What is missing: the audience, the one service, the proof you are allowed to claim, and any structure. Viral and engaging are wishes, not instructions, so the model aims at an average version of both.",
+          "Stronger prompt:",
+          "The rule about the hook matters more than it looks. A hook that overpromises may win a view and lose the trust the rest of the script needs. Fit beats hype, especially when the script carries your name."
+        ],
+        "list": [
+          "Role: Act as a script writer for short vertical video who keeps promises small and specific.",
+          "Task: Write a 45 second reel script with a hook, body, and call to action.",
+          "Reader: Small business owners who answer their own phone and miss calls while working.",
+          "Context: The service is an automated missed call text back. The only claim allowed is that the text goes out within a minute. No income claims, no invented client results.",
+          "Format: Hook in the first three seconds naming the missed call problem. Body in three short lines. Call to action asking for one word in the comments.",
+          "Rules: No sentence over fifteen words. The hook must promise only what the body delivers."
+        ]
+      },
+      {
+        "heading": "When to split one prompt into steps",
+        "paragraphs": [
+          "A single prompt that asks for research, ideas, a full draft, and a final polish usually produces a shallow version of each, and the finished look hides the shallowness. Split the work when your judgement is part of the quality. Ask for options first, choose one yourself, then ask for a draft of the chosen option, then a revision pass against a short checklist. Each step gives you a place to correct direction while correction is still cheap. This is slower in prompt count and faster in total time, because you stop rewriting answers that were built on a direction you never approved."
+        ]
+      },
+      {
+        "heading": "Prompt writing and prompt engineering",
+        "paragraphs": [
+          "Prompt engineering is the wider practice of designing inputs for AI systems, including testing, evaluation, and building prompts into products. Prompt writing is the everyday skill inside it, writing one clear instruction for one piece of work. You do not need the engineering side to get good answers from ChatGPT, Claude, or Gemini. You need the four jobs above done honestly. If you later build prompts into a tool or a workflow, the same structure still applies, you simply test it against more cases."
+        ]
+      },
+      {
+        "heading": "A two minute check before you send",
+        "paragraphs": [
+          "Read the prompt once and ask five questions. Is the deliverable named, or only the topic. Is the reader named. Did I paste the real material, with private details removed. Is the format, length, and order fixed. Have I replaced quality words like good, engaging, and professional with rules I could check. If two answers are no, fix those two lines before sending. That small repair prevents most of the regenerate cycle, because regenerating rerolls the same missing information.",
+          "If you would rather have the check done for you, paste the rough prompt into the prompt enhancer on this site. Enter your role and use case, and it rebuilds the prompt into the structured version above, with red flags for weak spots such as a missing audience or an open ended format. For the template on its own, read the structured prompt template guide. For the failure version of this page, read common prompt mistakes and why ChatGPT gives generic answers."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Do longer prompts always work better?",
+        "a": "No. Extra words help only when they add real information, such as your draft, your limits, or an example. A long prompt full of adjectives and repeated instructions can make the answer worse. Aim for complete, not long."
+      },
+      {
+        "q": "Should every prompt start with a role?",
+        "a": "Only when the role changes the point of view, vocabulary, or standards. For simple factual questions a role adds nothing. For advice, writing, and teaching, a specific role with a standard attached usually helps."
+      },
+      {
+        "q": "What is the fastest way to fix a generic answer?",
+        "a": "Name the reader and paste your real material. Those two additions remove the biggest guesses. Then fix the format and length so the answer arrives in a shape you can use."
+      },
+      {
+        "q": "Can I use the same prompt in ChatGPT, Claude, and Gemini?",
+        "a": "Yes. Role, task, context, and format work across all three. Outputs will still differ in tone and default structure, which is exactly why stating your format and rules matters."
+      }
+    ]
+  },
   {
     "slug": "common-prompt-mistakes",
     "title": "Common Prompt Mistakes That Make AI Answers Worse",
@@ -139,7 +750,7 @@ export const guides: Guide[] = [
   {
     slug: "why-chatgpt-gives-generic-answers",
     title: "Why ChatGPT Gives Generic Answers, and How to Fix It",
-    description: "ChatGPT sounds generic when your prompt leaves the audience, context, and format open. Learn the seven common causes and the exact fix for each one, with before and after prompts.",
+    description: "ChatGPT sounds generic when your prompt leaves audience, context and format open. Learn seven common causes and the exact fix for each, with examples.",
     excerpt: "A generic answer usually starts with a prompt that leaves too much open. Here is how to spot the cause and fix it in one rewrite.",
     date: "2026-12-16",
     readingTime: "6 min read",
@@ -232,7 +843,7 @@ export const guides: Guide[] = [
   {
     slug: "structured-prompt-template",
     title: "Structured Prompt Template: Role, Task, Context, Format",
-    description: "Copy a simple structured prompt template built on role, task, context, and format. See three filled examples for email, study, and a freelancer proposal, plus when to skip structure.",
+    description: "Copy a structured prompt template built on role, task, context and format, with filled examples for email, study and a freelancer proposal.",
     excerpt: "One template you can reuse for almost any task. Role, task, context, and format, with filled examples you can copy and edit.",
     date: "2026-12-16",
     readingTime: "6 min read",
@@ -330,7 +941,7 @@ export const guides: Guide[] = [
   {
     slug: "why-your-prompt-gets-weak-answers",
     title: "Why Your Prompt Gets Weak Answers",
-    description: "Most weak AI answers start before the model replies. Learn the prompt habits that cause vague, padded, or off target answers, and how to rewrite them with role, audience, format, and examples.",
+    description: "Most weak AI answers start before the model replies. Learn the prompt habits behind vague answers and rewrite them with role, audience and format.",
     excerpt: "Vague words, no audience, and no format force the AI to guess. Here is how to name what you want so the same model sounds smarter.",
     date: "2026-12-16",
     readingTime: "6 min read",
@@ -418,7 +1029,7 @@ export const guides: Guide[] = [
   {
     slug: "hook-body-cta-in-plain-words",
     title: "Hook, Body, CTA in Plain Words",
-    description: "A hook earns the next few seconds, the body pays the hook promise, and the call to action asks for one thing. Learn the structure with examples and a prompt template you can reuse.",
+    description: "A hook earns the next few seconds, the body pays the hook promise, and the call to action asks for one thing. Learn the structure with examples.",
     excerpt: "Three parts, three jobs. A hook that earns attention, a body that keeps its promise, and one clear call to action.",
     date: "2026-12-16",
     readingTime: "6 min read",
@@ -499,7 +1110,7 @@ export const guides: Guide[] = [
   {
     slug: "browser-analysis-and-your-privacy",
     title: "Browser Analysis and Your Privacy",
-    description: "What it means when a prompt tool runs in your browser, what it does not mean, and how to check any free tool before pasting client work, exam notes, or unpublished ideas.",
+    description: "What it means when a prompt tool runs in your browser, what it does not mean, and how to check any free tool before pasting client work or exam notes.",
     excerpt: "A tool that runs in your browser never receives your text. Here is what that protects, what it does not, and how to verify the claim.",
     date: "2026-12-16",
     readingTime: "6 min read",
@@ -584,7 +1195,7 @@ export const guides: Guide[] = [
   {
     slug: "expected-output-the-steering-line",
     title: "Expected Output: The Steering Line of a Prompt",
-    description: "Writing the exact result you want before the prompt is the strongest steering line you have. Learn how format, length, audience, and tone in one sentence beat ten adjectives.",
+    description: "Writing the exact result you want before the prompt is the strongest steering line you have. Format, length, audience and tone beat ten adjectives.",
     excerpt: "Format, length, audience, and tone in one sentence. The expected output line quietly decides whether an answer is usable.",
     date: "2026-12-16",
     readingTime: "6 min read",

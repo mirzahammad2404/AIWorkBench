@@ -8,7 +8,7 @@ export default function ToolsPage({ searchParams }: { searchParams: { q?: string
   return (
     <section className="block wrap">
       <p className="label">Flagship tool</p>
-      <h2>One tool, done properly.</h2>
+      <h1 className="page-title">One tool, done properly.</h1>
       <p className="lead">For now AI Workbenches is the prompt analyzer and enhancer only. Free, no account, and your text stays on your device.</p>
       {q && <p className="notice" style={{ marginTop: 18 }}>Showing results for “{searchParams.q}”. <Link href="/tools" style={{ color: "var(--accent)" }}>Clear search</Link></p>}
       <div className="gallery">

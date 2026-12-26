@@ -13,7 +13,7 @@ export default function Page() {
   return (
     <section className="block wrap">
       <p className="label">Guides</p>
-      <h2>Learn the structure, then use the tool.</h2>
+      <h1 className="page-title">Learn the structure, then use the tool.</h1>
       <p className="lead">Short original guides that pair with the prompt enhancer.</p>
       <div className="grid2" style={{ marginTop: 30 }}>
         {guides.map((guide) => (

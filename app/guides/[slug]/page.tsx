@@ -12,7 +12,7 @@ export function generateStaticParams() {
 export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
   const guide = getGuide(params.slug);
   if (!guide) return {};
-  return pageMeta(`/guides/${guide.slug}`, guide.title, guide.description);
+  return pageMeta(`/guides/${guide.slug}`, guide.title, guide.description, { type: "article", publishedTime: guide.date, modifiedTime: guide.date });
 }
 
 function formatDate(iso: string): string {
@@ -26,6 +26,8 @@ export default function Page({ params }: { params: { slug: string } }) {
   if (!guide) notFound();
   const url = `${SITE}/guides/${guide.slug}`;
   const related = relatedGuides(guide.slug);
+  const wordCount = [guide.excerpt, ...guide.sections.flatMap((s) => [...s.paragraphs, ...(s.list ?? [])]), ...guide.faqs.flatMap((f) => [f.q, f.a])]
+    .join(" ").split(/\s+/).filter(Boolean).length;
 
   return (
     <section className="block wrap">
@@ -36,7 +38,8 @@ export default function Page({ params }: { params: { slug: string } }) {
         description: guide.description,
         datePublished: guide.date,
         dateModified: guide.date,
-        author: { "@type": "Person", name: "Hammad Mustafa" },
+        inLanguage: "en", image: `${SITE}/opengraph-image`, wordCount,
+        author: { "@type": "Person", name: "Hammad Mustafa", url: "https://www.linkedin.com/in/hammad-mustafa-69b264385/", sameAs: ["https://www.linkedin.com/in/hammad-mustafa-69b264385/", "https://github.com/mirzahammad2404"] },
         publisher: { "@type": "Organization", name: "AI Workbenches", url: SITE },
         mainEntityOfPage: { "@type": "WebPage", "@id": url },
         url,
